@@ -15,7 +15,7 @@ pip install openpyxl
 python3 database/import_top2000.py 251225-top-2000-database-2025.xlsx database/schema.sql data/top2000.sqlite database/importrapport.md
 ```
 
-Hoe de import werkt staat in [database/README.md](database/README.md). Let op: de complete jaarlijsten vallen mogelijk onder het databankrecht van NPO, en de opgeschoonde verzameling is het werk van Erwin Groenhof.
+Hoe de import werkt staat in [database/README.md](database/README.md).
 
 ## Lokaal starten
 
@@ -116,14 +116,9 @@ data/
 ## Aannames (graag checken)
 
 - **B1. Zoeken in het geheugen in plaats van FTS5.** De server laadt bij het starten ~5.000 nummers en ~2.000 artiesten met al hun schrijfwijzen in het geheugen (ca. 130 ms). Daarop zoekt hij met woordmatching en trigramgelijkenis. Typefouten vindt hij zo beter dan met de FTS5-index in de database, en het werkt straks hetzelfde op Cloudflare D1. De FTS5-tabel `zoek` blijft in de database, maar de server gebruikt hem alleen voor de lijst met schrijfwijzen.
-- **B2. De database staat in de repository, de Excel niet.** Dat is op jouw verzoek, ook al is de repository publiek. Het importscript en het schema staan in `database/`.
-- **B3. `lijst` geeft maximaal 100 posities per aanroep**, zoals in het advies staat. Lokaal geeft de resource `top2000://editie/{jaar}` wel de hele lijst. Haal die resource weg als je de server publiek maakt.
+- **B2. De database staat in de repository, de Excel niet.** Het importscript en het schema staan in `database/`.
+- **B3. `lijst` geeft maximaal 100 posities per aanroep**, zoals in het advies staat. De resource `top2000://editie/{jaar}` geeft wel de hele lijst.
 - **B4. Het releasejaar komt uit `nummer.releasejaar`**, dus uit de meest recente editie. Bij ruim 200 nummers stond in oudere edities een ander jaar. Dat raakt `statistiek` met de onderwerpen decennium en releasejaar.
 - **B5. Een samenwerking telt mee voor elke artiest.** In `statistiek` met onderwerp artiest telt "David Bowie & Queen" dus voor allebei.
 - **B6. `artiest_overzicht` met een naam** werkt alleen als de naam precies één artiest oplevert (accenten en hoofdletters doen niet mee). Anders krijgt Claude suggesties met id terug.
 - **B7. Geen generieke SQL-tool.** Het advies noemt die als lokale extra. Die is nog niet gebouwd.
-- **B8. Servernaam "Top 2000 archief"**, neutraal vanwege het merk "NPO Radio 2 Top 2000". In het antwoord op `top2000://over` en in de serverinstructies staat de bronvermelding.
-
-## Publiek maken
-
-Nog niet doen. Volgens het advies kan dat pas na toestemming van NPO en van Erwin Groenhof, de samensteller van de Excel. Technisch kan de server dan met `createMcpHandler` uit dezelfde SDK over Streamable HTTP draaien, bijvoorbeeld op Cloudflare Workers met D1.
