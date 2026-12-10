@@ -7,6 +7,24 @@ import { maakKandidaat, zoekIn, vouw, type Kandidaat } from './zoeken.js';
 export class Top2000Fout extends Error {}
 
 export const MAX_LIJST = 100;
+export const MAX_FILTER = 500;
+
+export interface NummerFilter {
+  min_noteringen?: number;
+  max_noteringen?: number;
+  releasejaar_van?: number;
+  releasejaar_tot?: number;
+  hoogste_positie_max?: number;
+  eerste_editie_van?: number;
+  eerste_editie_tot?: number;
+  laatste_editie_van?: number;
+  laatste_editie_tot?: number;
+  in_jaar?: number;
+  niet_in_jaar?: number;
+  sorteer: 'artiest' | 'titel' | 'aantal_noteringen' | 'hoogste_positie' | 'gemiddelde_positie' | 'releasejaar' | 'eerste_editie' | 'laatste_editie';
+  limiet: number;
+  offset: number;
+}
 
 interface NummerInfo {
   nummer_id: number;
@@ -366,6 +384,63 @@ export class Top2000 {
         };
       }
     }
+  }
+
+  // ---------- 9. nummers_filteren ----------
+  nummersFilteren(f: NummerFilter) {
+    if (f.in_jaar !== undefined) this.checkJaar(f.in_jaar);
+    if (f.niet_in_jaar !== undefined) this.checkJaar(f.niet_in_jaar);
+    const waar: string[] = [];
+    const p: Record<string, number> = {};
+    const bereik = (kolom: string, min: number | undefined, max: number | undefined, naam: string) => {
+      if (min !== undefined) { waar.push(`${kolom} >= @${naam}_min`); p[`${naam}_min`] = min; }
+      if (max !== undefined) { waar.push(`${kolom} <= @${naam}_max`); p[`${naam}_max`] = max; }
+    };
+    bereik('s.aantal_noteringen', f.min_noteringen, f.max_noteringen, 'not');
+    bereik('s.releasejaar', f.releasejaar_van, f.releasejaar_tot, 'rel');
+    bereik('s.hoogste_positie', undefined, f.hoogste_positie_max, 'pos');
+    bereik('s.eerste_editie', f.eerste_editie_van, f.eerste_editie_tot, 'eerst');
+    bereik('s.laatste_editie', f.laatste_editie_van, f.laatste_editie_tot, 'laatst');
+    if (f.in_jaar !== undefined) { waar.push('EXISTS (SELECT 1 FROM notering x WHERE x.nummer_id = s.nummer_id AND x.editie_jaar = @in_jaar)'); p.in_jaar = f.in_jaar; }
+    if (f.niet_in_jaar !== undefined) { waar.push('NOT EXISTS (SELECT 1 FROM notering x WHERE x.nummer_id = s.nummer_id AND x.editie_jaar = @niet_in_jaar)'); p.niet_in_jaar = f.niet_in_jaar; }
+    const orde: Record<NummerFilter['sorteer'], string> = {
+      artiest: 'a.sorteernaam COLLATE NOCASE, s.titel COLLATE NOCASE',
+      titel: 's.titel COLLATE NOCASE, a.sorteernaam COLLATE NOCASE',
+      aantal_noteringen: 's.aantal_noteringen DESC, s.gemiddelde_positie',
+      hoogste_positie: 's.hoogste_positie, s.gemiddelde_positie',
+      gemiddelde_positie: 's.gemiddelde_positie',
+      releasejaar: 's.releasejaar, a.sorteernaam COLLATE NOCASE, s.titel COLLATE NOCASE',
+      eerste_editie: 's.eerste_editie, s.hoogste_positie',
+      laatste_editie: 's.laatste_editie DESC, s.hoogste_positie',
+    };
+    const from = `FROM v_nummer_stats s
+      JOIN nummer_artiest na ON na.nummer_id = s.nummer_id AND na.volgorde = 1
+      JOIN artiest a ON a.id = na.artiest_id
+      ${waar.length ? 'WHERE ' + waar.join(' AND ') : ''}`;
+    const totaal = this.db.prepare(`SELECT COUNT(*) ${from}`).pluck().get(p) as number;
+    const rijen = this.db
+      .prepare(
+        `SELECT s.nummer_id, s.artiest, s.titel, s.releasejaar, s.aantal_noteringen, s.hoogste_positie, s.gemiddelde_positie,
+                s.eerste_editie, s.laatste_editie ${from}
+         ORDER BY ${orde[f.sorteer]}, s.nummer_id LIMIT @limiet OFFSET @offset`,
+      )
+      .all({ ...p, limiet: f.limiet, offset: f.offset }) as Record<string, unknown>[];
+    // Bij precies één notering: alleen jaar en positie, de rest is dan dubbel.
+    const enkel = this.db.prepare('SELECT editie_jaar, positie FROM notering WHERE nummer_id = ?');
+    const nummers = rijen.map((r) => {
+      if (r.aantal_noteringen !== 1) return r;
+      const n = enkel.get(r.nummer_id) as { editie_jaar: number; positie: number };
+      return { nummer_id: r.nummer_id, artiest: r.artiest, titel: r.titel, releasejaar: r.releasejaar, aantal_noteringen: 1, jaar: n.editie_jaar, positie: n.positie };
+    });
+    return {
+      totaal,
+      offset: f.offset,
+      aantal: nummers.length,
+      ...(f.offset + nummers.length < totaal ? { volgende_offset: f.offset + nummers.length } : {}),
+      sortering: f.sorteer,
+      toelichting: 'Sorteren op artiest gebruikt de eerstgenoemde artiest zonder lidwoord ("The Beatles" bij B).',
+      nummers,
+    };
   }
 
   // ---------- resources ----------

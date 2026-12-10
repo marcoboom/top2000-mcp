@@ -19,10 +19,10 @@ const tekst = (r: any) => r.content[0].text as string;
 const data = (r: any) => JSON.parse(tekst(r));
 
 describe('MCP over stdio', () => {
-  it('biedt de acht tools aan', async () => {
+  it('biedt de negen tools aan', async () => {
     const { tools } = await client.listTools();
     expect(tools.map((t) => t.name).sort()).toEqual(
-      ['artiest_overzicht', 'lijst', 'nieuw_en_uitgevallen', 'statistiek', 'stijgers_dalers', 'uitzendmoment', 'verloop_nummer', 'zoek'],
+      ['artiest_overzicht', 'lijst', 'nieuw_en_uitgevallen', 'nummers_filteren', 'statistiek', 'stijgers_dalers', 'uitzendmoment', 'verloop_nummer', 'zoek'],
     );
     expect(tools.every((t) => t.annotations?.readOnlyHint)).toBe(true);
   });
@@ -53,6 +53,7 @@ describe('MCP over stdio', () => {
       ['nieuw_en_uitgevallen', { jaar: 2025, limiet: 3 }],
       ['uitzendmoment', { datum: '2025-12-31', uur: 23 }],
       ['statistiek', { onderwerp: 'decennium', jaar: 2025 }],
+      ['nummers_filteren', { max_noteringen: 1, limiet: 5 }],
     ];
     for (const [name, args] of calls) {
       const r: any = await client.callTool({ name, arguments: args as Record<string, unknown> });

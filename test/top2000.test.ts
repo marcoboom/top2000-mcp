@@ -171,3 +171,32 @@ describe('statistiek', () => {
     expect(a.nummers.map((n: any) => n.titel)).toContain('Bohemian Rhapsody');
   });
 });
+
+describe('nummers_filteren', () => {
+  const basis = { sorteer: 'artiest' as const, limiet: 500, offset: 0 };
+  it('nummers met precies één notering, op artiest en titel', () => {
+    const r: any = t2k.nummersFilteren({ ...basis, min_noteringen: 1, max_noteringen: 1 });
+    expect(r.totaal).toBe(687);
+    expect(r.aantal).toBe(500);
+    expect(r.volgende_offset).toBe(500);
+    expect(r.nummers.every((n: any) => n.aantal_noteringen === 1 && n.jaar && n.positie)).toBe(true);
+    const rest: any = t2k.nummersFilteren({ ...basis, min_noteringen: 1, max_noteringen: 1, offset: 500 });
+    expect(rest.aantal).toBe(187);
+    expect(rest.volgende_offset).toBeUndefined();
+    const ids = new Set([...r.nummers, ...rest.nummers].map((n: any) => n.nummer_id));
+    expect(ids.size).toBe(687);
+  });
+  it('sorteert op artiest zonder "The"', () => {
+    const r: any = t2k.nummersFilteren({ ...basis, in_jaar: 2025 });
+    const i = r.nummers.findIndex((n: any) => n.artiest === 'The Beatles');
+    expect(i).toBeGreaterThan(-1);
+    expect(r.nummers.slice(0, i).some((n: any) => /^[c-z]/i.test(n.artiest.replace(/^the /i, '')))).toBe(false);
+  });
+  it('combineert filters', () => {
+    const r: any = t2k.nummersFilteren({ ...basis, sorteer: 'hoogste_positie', releasejaar_van: 1980, releasejaar_tot: 1989, hoogste_positie_max: 10 });
+    expect(r.totaal).toBeGreaterThan(0);
+    expect(r.nummers.every((n: any) => n.releasejaar >= 1980 && n.releasejaar <= 1989 && n.hoogste_positie <= 10)).toBe(true);
+    const weg: any = t2k.nummersFilteren({ ...basis, in_jaar: 2024, niet_in_jaar: 2025 });
+    expect(weg.totaal).toBe(t2k.nieuwEnUitgevallen(2025, 1).aantallen.uitgevallen);
+  });
+});

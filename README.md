@@ -25,7 +25,7 @@ Je hebt Node.js 22 of nieuwer nodig (`node -v`) en de database in `data/` (zit i
 cd top2000-mcp
 npm install
 npm run build
-npm test          # 36 tests tegen de database, inclusief een echte MCP-verbinding
+npm test          # 39 tests tegen de database, inclusief een echte MCP-verbinding
 ```
 
 Met de MCP Inspector kun je elke tool met de hand proberen:
@@ -54,7 +54,7 @@ De server zoekt de database standaard in `data/top2000.sqlite`. Een ander bestan
 }
 ```
 
-3. Sluit Claude Desktop helemaal af en start opnieuw. In een nieuw gesprek staat "top2000" dan tussen je connectors, met acht tools. Vraag bijvoorbeeld: "Wat was de top 10 van 2003?"
+3. Sluit Claude Desktop helemaal af en start opnieuw. In een nieuw gesprek staat "top2000" dan tussen je connectors, met negen tools. Vraag bijvoorbeeld: "Wat was de top 10 van 2003?"
 
 Gebruik je nvm of een andere Node-versiebeheerder, zet dan bij `command` het volledige pad uit `which node`. Claude Desktop vindt anders soms een oudere Node-versie, en dan start `better-sqlite3` niet.
 
@@ -80,6 +80,7 @@ Alle tools zijn alleen-lezen. Ze geven compacte JSON terug met ids, zodat Claude
 | `nieuw_en_uitgevallen` | jaar, limiet | Nieuwe binnenkomers, terugkeerders en uitvallers, met totalen |
 | `uitzendmoment` | nummer_id, of datum met eventueel een uur | De dag en het uur van uitzending, of wat er op dat moment gedraaid werd. Alleen voor 2025. |
 | `statistiek` | onderwerp (decennium, releasejaar, artiest of altijd_genoteerd), jaar, aantal | Tellingen en ranglijsten |
+| `nummers_filteren` | aantal noteringen (min/max), releasejaar, hoogste positie, eerste/laatste editie, in_jaar, niet_in_jaar, sorteer, limiet, offset | Alle nummers die aan de voorwaarden voldoen, met totaal. Bijvoorbeeld "alle nummers die maar één keer in de lijst stonden, op artiest en titel". Maximaal 500 per aanroep, daarna verder met offset. |
 
 ### Resources
 

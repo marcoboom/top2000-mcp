@@ -1,7 +1,7 @@
 // Registreert de tools, resources en prompts op een McpServer.
 import { McpServer, ResourceTemplate, type CallToolResult } from '@modelcontextprotocol/server';
 import { z } from 'zod';
-import { MAX_LIJST, Top2000, Top2000Fout } from './top2000.js';
+import { MAX_FILTER, MAX_LIJST, Top2000, Top2000Fout } from './top2000.js';
 
 export const BRON =
   'Bron: Top 2000-database 1999-2025 van Erwin Groenhof (versie 2025.4), samengesteld uit de lijsten van NPO Radio 2. Alleen voor eigen gebruik.';
@@ -183,6 +183,40 @@ export function maakServer(t2k: Top2000): McpServer {
       annotations: ALLEEN_LEZEN,
     },
     veilig(({ onderwerp, jaar, aantal }) => t2k.statistiek(onderwerp, jaar, aantal)),
+  );
+
+  // 9. nummers_filteren
+  const editie = z.number().int().min(t2k.eersteJaar).max(t2k.laatsteJaar);
+  server.registerTool(
+    'nummers_filteren',
+    {
+      title: 'Nummers filteren',
+      description:
+        'Alle nummers die aan voorwaarden voldoen, gesorteerd en met totaal. Bijvoorbeeld: nummers die maar één keer genoteerd stonden ' +
+        '(min_noteringen 1, max_noteringen 1, sorteer artiest), nummers uit de jaren 80 met een top 10-notering, of nummers die in 2024 wel en in 2025 niet stonden. ' +
+        `Maximaal ${MAX_FILTER} per aanroep; haal de rest op met offset (zie volgende_offset).`,
+      inputSchema: z.object({
+        min_noteringen: z.number().int().min(1).optional().describe('Minimaal aantal edities waarin het nummer stond'),
+        max_noteringen: z.number().int().min(1).optional().describe('Maximaal aantal edities waarin het nummer stond'),
+        releasejaar_van: z.number().int().optional(),
+        releasejaar_tot: z.number().int().optional(),
+        hoogste_positie_max: z.number().int().min(1).max(2000).optional().describe('Alleen nummers die ooit op deze positie of hoger stonden (bv. 10 = ooit in de top 10)'),
+        eerste_editie_van: editie.optional().describe('Eerste notering in of na dit jaar'),
+        eerste_editie_tot: editie.optional().describe('Eerste notering in of voor dit jaar'),
+        laatste_editie_van: editie.optional().describe('Laatste notering in of na dit jaar'),
+        laatste_editie_tot: editie.optional().describe('Laatste notering in of voor dit jaar'),
+        in_jaar: editie.optional().describe('Stond in deze editie'),
+        niet_in_jaar: editie.optional().describe('Stond niet in deze editie'),
+        sorteer: z
+          .enum(['artiest', 'titel', 'aantal_noteringen', 'hoogste_positie', 'gemiddelde_positie', 'releasejaar', 'eerste_editie', 'laatste_editie'])
+          .default('artiest')
+          .describe('artiest en titel sorteren alfabetisch (daarna op titel resp. artiest)'),
+        limiet: z.number().int().min(1).max(MAX_FILTER).default(100),
+        offset: z.number().int().min(0).default(0),
+      }),
+      annotations: ALLEEN_LEZEN,
+    },
+    veilig((f) => t2k.nummersFilteren(f)),
   );
 
   // Resources
