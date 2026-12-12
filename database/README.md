@@ -140,7 +140,7 @@ Correcties zijn makkelijk aan te brengen. Voeg ze toe aan `ARTIEST_ALIAS`, `NIET
 
 ```bash
 # 1. Ophalen (netwerk, 1 verzoek per seconde; hervatbaar, slaat over wat al in de cache staat)
-python3 musicbrainz.py ophalen top2000.sqlite musicbrainz_cache.json
+python3 musicbrainz.py ophalen top2000.sqlite musicbrainz_cache.json [--plaatsen]
 # 2. Toepassen (geen netwerk): schrijft de tabellen en views en een rapport
 python3 musicbrainz.py toepassen top2000.sqlite musicbrainz_cache.json musicbrainz_rapport.md
 ```
@@ -160,7 +160,7 @@ python3 musicbrainz.py toepassen top2000.sqlite musicbrainz_cache.json musicbrai
 Let op bij het gebruik:
 
 - Bij een persoon zijn `begindatum`/`einddatum` geboorte en overlijden, bij een groep oprichting en opheffing. "Jaren actief" van een solo-artiest staat niet in MusicBrainz; gebruik daarvoor `eerste_releasejaar`/`laatste_releasejaar` uit `v_artiest_spel`.
-- `land` is het land waar MusicBrainz de artiest bij indeelt; `afkomst` is het land van de geboorte- of oprichtingsplaats (Adamo: land België, geboren in Italië).
+- `land` is het land waar MusicBrainz de artiest bij indeelt; `afkomst` is het land van de geboorte- of oprichtingsplaats (Adamo: land België, geboren in Italië). Dat land wordt alleen opgezocht met `--plaatsen`; anders is `afkomst` gelijk aan `land`.
 - `aantal_leden` telt iedereen die ooit lid was, ook kortstondig.
 - Kerngegevens van MusicBrainz zijn CC0. Genres en tags vallen onder CC BY-NC-SA 3.0: noem MusicBrainz als bron en gebruik ze niet commercieel.
 

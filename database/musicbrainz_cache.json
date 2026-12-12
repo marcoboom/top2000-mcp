@@ -31028,6 +31028,9641 @@
    "methode": "naam",
    "naam": "Bobbie Gentry",
    "opgehaald": "2026-12-12"
+  },
+  "bobby brown": {
+   "mb": {
+    "begin": "1969-02-05",
+    "begin_gebied": {
+     "id": "e331bfdf-b908-429c-a79b-710cf9c06abb",
+     "iso": null,
+     "naam": "Boston"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "new jack swing",
+      5
+     ],
+     [
+      "contemporary r&b",
+      4
+     ],
+     [
+      "pop",
+      4
+     ],
+     [
+      "hip hop",
+      2
+     ],
+     [
+      "r&b",
+      2
+     ],
+     [
+      "ballad",
+      1
+     ],
+     [
+      "dance-pop",
+      1
+     ],
+     [
+      "pop soul",
+      1
+     ],
+     [
+      "quiet storm",
+      1
+     ],
+     [
+      "soul",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b4b94b15-1535-48a4-aa1e-d44e55d75bc5",
+      "naam": "New Edition",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f9b197e7-dfbd-410f-ac1b-394dcc7caffb",
+      "naam": "B. Brown Posse",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "1859f7d5-56f3-4ec9-970e-045b4fa25c59",
+      "naam": "RBRM",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "de54f973-19a1-424f-b46a-190a8ab8b793",
+      "naam": "Heads of State",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "d11f9c07-0eac-4a1f-a443-19cd0f63d5f0",
+    "naam": "Bobby Brown",
+    "sorteernaam": "Brown, Bobby",
+    "tags": [
+     [
+      "new jack swing",
+      5
+     ],
+     [
+      "contemporary r&b",
+      4
+     ],
+     [
+      "pop",
+      4
+     ],
+     [
+      "hip hop",
+      2
+     ],
+     [
+      "r&b",
+      2
+     ],
+     [
+      "2008 universal fire victim",
+      1
+     ],
+     [
+      "ballad",
+      1
+     ],
+     [
+      "dance-pop",
+      1
+     ],
+     [
+      "pop soul",
+      1
+     ],
+     [
+      "quiet storm",
+      1
+     ]
+    ],
+    "toelichting": "R&B singer, New Edition member",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bobby Brown",
+   "opgehaald": "2026-12-12"
+  },
+  "bobby goldsboro": {
+   "mb": {
+    "begin": "1941-01-18",
+    "begin_gebied": {
+     "id": "238b2fe8-a4b9-488b-80fd-c9c4f639d974",
+     "iso": null,
+     "naam": "Marianna"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "christmas music",
+      1
+     ],
+     [
+      "country pop",
+      1
+     ],
+     [
+      "pop",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [],
+    "mbid": "a85c70af-90e4-4a7c-83b1-e1bd567d7d2f",
+    "naam": "Bobby Goldsboro",
+    "sorteernaam": "Goldsboro, Bobby",
+    "tags": [
+     [
+      "christmas music",
+      1
+     ],
+     [
+      "country pop",
+      1
+     ],
+     [
+      "pop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bobby Goldsboro",
+   "opgehaald": "2026-12-12"
+  },
+  "bobby mcferrin": {
+   "mb": {
+    "begin": "1950-03-11",
+    "begin_gebied": {
+     "id": "261962ea-d8c2-4eaf-a80c-f14376ffadb0",
+     "iso": null,
+     "naam": "Manhattan"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "jazz",
+      4
+     ],
+     [
+      "smooth jazz",
+      2
+     ],
+     [
+      "classical",
+      1
+     ],
+     [
+      "vocal jazz",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8781d34f-2ab7-4c61-9acd-fa5ffd4f3a37",
+      "naam": "Vocal Summit",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "eponymous"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "31d5725c-60af-4a07-8eaa-178f3710dbd0",
+      "naam": "Bobby McFerrin's Circlesong",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "a996b5bd-db99-4257-b036-336f63448aa2",
+    "naam": "Bobby McFerrin",
+    "sorteernaam": "McFerrin, Bobby",
+    "tags": [
+     [
+      "jazz",
+      4
+     ],
+     [
+      "smooth jazz",
+      2
+     ],
+     [
+      "classical",
+      1
+     ],
+     [
+      "vocal",
+      1
+     ],
+     [
+      "vocal jazz",
+      1
+     ],
+     [
+      "world",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bobby Mcferrin",
+   "opgehaald": "2026-12-12"
+  },
+  "bobby rydell": {
+   "mb": {
+    "begin": "1942-04-26",
+    "begin_gebied": {
+     "id": "0eeb01c2-6e31-46ad-96b8-319749f731d2",
+     "iso": null,
+     "naam": "Philadelphia"
+    },
+    "eind": "2022-04-05",
+    "eind_gebied": {
+     "id": "0e0bd129-37ce-453e-b84f-ef3098b8d26a",
+     "iso": null,
+     "naam": "Abington Township"
+    },
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "rock and roll",
+      1
+     ],
+     [
+      "traditional pop",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": true,
+    "land": "US",
+    "leden": [],
+    "mbid": "05ae3db6-4d20-4ea2-97a6-024d3f0e56c8",
+    "naam": "Bobby Rydell",
+    "sorteernaam": "Rydell, Bobby",
+    "tags": [
+     [
+      "rock and roll",
+      1
+     ],
+     [
+      "traditional pop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bobby Rydell",
+   "opgehaald": "2026-12-12"
+  },
+  "bobby vinton": {
+   "mb": {
+    "begin": "1935-04-16",
+    "begin_gebied": {
+     "id": "48e36578-2814-4e6d-83a3-0f786847326c",
+     "iso": null,
+     "naam": "Canonsburg"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "blue-eyed soul",
+      2
+     ],
+     [
+      "traditional pop",
+      2
+     ],
+     [
+      "christmas music",
+      1
+     ],
+     [
+      "pop",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [],
+    "mbid": "f37f26ea-6a9a-49b8-9614-bdad762f1ba6",
+    "naam": "Bobby Vinton",
+    "sorteernaam": "Vinton, Bobby",
+    "tags": [
+     [
+      "blue-eyed soul",
+      2
+     ],
+     [
+      "traditional pop",
+      2
+     ],
+     [
+      "2008 universal fire victim",
+      1
+     ],
+     [
+      "adult contemporary",
+      1
+     ],
+     [
+      "christmas music",
+      1
+     ],
+     [
+      "pop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bobby Vinton",
+   "opgehaald": "2026-12-12"
+  },
+  "bojoura": {
+   "mb": {
+    "begin": "1947-04-15",
+    "begin_gebied": {
+     "id": "1bf52e6e-d46b-4013-9427-3ad4446ecbc0",
+     "iso": null,
+     "naam": "Den Haag"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "NL",
+    "leden": [],
+    "mbid": "d0b3d6b0-cc3f-4f08-a556-c41dd48f90f4",
+    "naam": "Bojoura",
+    "sorteernaam": "Bojoura",
+    "tags": [],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bojoura",
+   "opgehaald": "2026-12-12"
+  },
+  "bokkers": {
+   "mb": {
+    "begin": "2010",
+    "begin_gebied": {
+     "id": "1240a736-eef8-4607-9a34-10a39d0a26bb",
+     "iso": null,
+     "naam": "Overijssel"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [
+       "background vocals",
+       "electric guitar",
+       "original"
+      ],
+      "begin": "2011",
+      "eind": "2021",
+      "gestopt": true,
+      "mbid": "8ef7594c-ba94-4d9d-bbc0-ce8c019b64ae",
+      "naam": "Erik Neimeijer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric guitar",
+       "lead vocals",
+       "original"
+      ],
+      "begin": "2011",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "7b091df9-a520-4fbc-97f1-e5adb380492e",
+      "naam": "Hendrik Jan Bökkers",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "2013",
+      "eind": "2021",
+      "gestopt": true,
+      "mbid": "20d97603-ca47-444a-a76a-34c73cb0ae85",
+      "naam": "Jeroen Hobert",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric bass guitar"
+      ],
+      "begin": "2013",
+      "eind": "2021",
+      "gestopt": true,
+      "mbid": "e0c68a98-9367-43fe-bad0-51f6b3e1e17a",
+      "naam": "Arjan Pronk",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "2021",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "62bae3f9-9174-4c6e-ac4b-d339e1298ba5",
+      "naam": "Stef Hoekjen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric bass guitar"
+      ],
+      "begin": "2021",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "49de2ef2-54de-4f1a-94db-61ba8deeeda2",
+      "naam": "Bart Petter",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "keyboard"
+      ],
+      "begin": "2021",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "cde812ba-b6f8-4c3d-9f98-3c4b7d62475c",
+      "naam": "Jeroen Sweers",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric guitar"
+      ],
+      "begin": "2021",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "84ec9884-5444-4e92-814f-6cb2f459e47f",
+      "naam": "Jim Zwinselman",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "81471477-55c9-4779-8ef7-3241c8e71eaf",
+    "naam": "Bökkers",
+    "sorteernaam": "Bökkers",
+    "tags": [],
+    "toelichting": "Dutch rock band",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bökkers",
+   "opgehaald": "2026-12-12"
+  },
+  "bolland & bolland": {
+   "mb": {
+    "begin": "1971",
+    "begin_gebied": null,
+    "eind": "1998",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [
+     [
+      "pop",
+      1
+     ],
+     [
+      "synth-pop",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "74037cd6-174d-4b62-9581-096da221c066",
+      "naam": "Ferdi Bolland",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "78464651-0f74-4129-98d8-d79029c71a05",
+      "naam": "Rob Bolland",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "e9c9978f-c191-43dc-9f40-d3afd3aa366d",
+    "naam": "Bolland & Bolland",
+    "sorteernaam": "Bolland & Bolland",
+    "tags": [
+     [
+      "pop",
+      1
+     ],
+     [
+      "synth-pop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bolland & Bolland",
+   "opgehaald": "2026-12-12"
+  },
+  "bomfunk mcs": {
+   "mb": {
+    "begin": "1997",
+    "begin_gebied": {
+     "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+     "iso": "FI",
+     "naam": "Finland"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+     "iso": "FI",
+     "naam": "Finland"
+    },
+    "genres": [
+     [
+      "hip hop",
+      5
+     ],
+     [
+      "breakbeat",
+      4
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "FI",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1997",
+      "eind": "2001",
+      "gestopt": true,
+      "mbid": "9f4abcb3-be32-4950-aa9b-2a2061b0f7ae",
+      "naam": "DJ Gismo",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1997",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "16510dcd-d539-4ed4-b087-4b62bf02ff21",
+      "naam": "B.O.W.",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "2001",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "bb4f0e1a-b0b5-4e38-b3d0-692ddbc77305",
+      "naam": "Okke Komulainen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "2001",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "52e4ee4e-fbd9-47e0-94b9-62f4aca92b64",
+      "naam": "Riku Pentti",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a13387c4-cdcf-45c6-80ff-2b0aeffdcd8b",
+      "naam": "Ville Mäkinen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "425a382b-c10b-4be1-812a-8824d51980ed",
+      "naam": "Ari Toikka",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "5dfbf314-2052-4c3b-9a7a-5270fb3b2a55",
+    "naam": "Bomfunk MC’s",
+    "sorteernaam": "Bomfunk MC’s",
+    "tags": [
+     [
+      "hip hop",
+      5
+     ],
+     [
+      "breakbeat",
+      4
+     ]
+    ],
+    "toelichting": "Finnish breakbeat hip hop group",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bomfunk MC's",
+   "opgehaald": "2026-12-12"
+  },
+  "bon jovi": {
+   "mb": {
+    "begin": "1983",
+    "begin_gebied": {
+     "id": "5048da4b-5fe9-45fa-8c35-9fe09e4abcbc",
+     "iso": null,
+     "naam": "Sayreville"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "rock",
+      17
+     ],
+     [
+      "hard rock",
+      16
+     ],
+     [
+      "glam metal",
+      13
+     ],
+     [
+      "arena rock",
+      6
+     ],
+     [
+      "pop rock",
+      6
+     ],
+     [
+      "classic rock",
+      4
+     ],
+     [
+      "heartland rock",
+      4
+     ],
+     [
+      "aor",
+      2
+     ],
+     [
+      "country pop",
+      1
+     ],
+     [
+      "country rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "background vocals",
+       "electric guitar",
+       "original"
+      ],
+      "begin": "1983",
+      "eind": "1983",
+      "gestopt": true,
+      "mbid": "77d974a6-27a2-44c1-9cb8-28c4000a040f",
+      "naam": "Dave “The Snake” Sabo",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "background vocals",
+       "bass guitar",
+       "original"
+      ],
+      "begin": "1983",
+      "eind": "1994",
+      "gestopt": true,
+      "mbid": "bf15cae8-bca0-4f96-9a2c-3dd0629e07b9",
+      "naam": "Alec John Such",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "acoustic guitar",
+       "background vocals",
+       "electric guitar",
+       "lead vocals",
+       "talkbox"
+      ],
+      "begin": "1983",
+      "eind": "2013",
+      "gestopt": true,
+      "mbid": "3ae4a23a-80a2-408f-9079-d6571c2525ae",
+      "naam": "Richie Sambora",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "acoustic guitar",
+       "electric guitar",
+       "eponymous",
+       "lead vocals",
+       "maracas",
+       "original"
+      ],
+      "begin": "1983",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "5ace9b0c-cc21-4d8f-8e08-a70234439f2a",
+      "naam": "Jon Bon Jovi",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "background vocals",
+       "keyboard",
+       "lead vocals",
+       "original",
+       "pedal steel guitar",
+       "piano"
+      ],
+      "begin": "1983",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "1ca7845a-78e8-48e7-8f1b-68ffd2159342",
+      "naam": "David Bryan",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "background vocals",
+       "drums (drum set)",
+       "lead vocals",
+       "original",
+       "percussion"
+      ],
+      "begin": "1983",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9cdaf9e0-1b4e-4b35-bb0a-4735a506cd09",
+      "naam": "Tico Torres",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "background vocals",
+       "bass guitar"
+      ],
+      "begin": "2016",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "5285ae34-3461-4911-a1ce-108cba753260",
+      "naam": "Hugh McDonald",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "acoustic guitar",
+       "background vocals",
+       "electric guitar",
+       "lead vocals",
+       "talkbox"
+      ],
+      "begin": "2016",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "75d1bf84-030d-46e1-8466-4f7e32b6265d",
+      "naam": "Phil X",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "5dcdb5eb-cb72-4e6e-9e63-b7bace604965",
+    "naam": "Bon Jovi",
+    "sorteernaam": "Bon Jovi",
+    "tags": [
+     [
+      "rock",
+      17
+     ],
+     [
+      "hard rock",
+      16
+     ],
+     [
+      "glam metal",
+      13
+     ],
+     [
+      "arena rock",
+      6
+     ],
+     [
+      "pop rock",
+      6
+     ],
+     [
+      "classic rock",
+      4
+     ],
+     [
+      "heartland rock",
+      4
+     ],
+     [
+      "aor",
+      2
+     ],
+     [
+      "buttrock",
+      1
+     ],
+     [
+      "country pop",
+      1
+     ]
+    ],
+    "toelichting": "group",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bon Jovi",
+   "opgehaald": "2026-12-12"
+  },
+  "boney m": {
+   "mb": {
+    "begin": "1975",
+    "begin_gebied": {
+     "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+     "iso": "DE",
+     "naam": "Germany"
+    },
+    "eind": "1986",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+     "iso": "DE",
+     "naam": "Germany"
+    },
+    "genres": [
+     [
+      "disco",
+      7
+     ],
+     [
+      "europop",
+      3
+     ],
+     [
+      "pop",
+      3
+     ],
+     [
+      "dance-pop",
+      2
+     ],
+     [
+      "soul",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "DE",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1976",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "4909a36e-4c6a-41a1-8211-ec314f018336",
+      "naam": "Liz Mitchell",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1982",
+      "eind": "1986",
+      "gestopt": true,
+      "mbid": "b15fa2ca-8934-40bb-a139-b94d7a883a39",
+      "naam": "Reggie Tsiboe",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1984",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "af221dbe-8908-41aa-a9ef-d692f68d0b63",
+      "naam": "Bobby Farrell",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1989",
+      "eind": "1990",
+      "gestopt": true,
+      "mbid": "b15fa2ca-8934-40bb-a139-b94d7a883a39",
+      "naam": "Reggie Tsiboe",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "1976-02",
+      "gestopt": true,
+      "mbid": "415ff50e-9f79-4868-9e54-1217e9ec752f",
+      "naam": "Claudja Barry",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "1981",
+      "gestopt": true,
+      "mbid": "af221dbe-8908-41aa-a9ef-d692f68d0b63",
+      "naam": "Bobby Farrell",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "41c15835-bdd5-41b5-bc9a-2b88b4d8df80",
+      "naam": "Marcia Barrett",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f01a848f-158a-4dc7-90c5-3e67ab67c8a4",
+      "naam": "Frank Farian",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "049dade2-7df8-424d-9018-ac518726f748",
+      "naam": "Maizie Williams",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "5403bf6e-bc1d-4e62-b31f-926a2bf66a14",
+    "naam": "Boney M.",
+    "sorteernaam": "Boney M.",
+    "tags": [
+     [
+      "disco",
+      7
+     ],
+     [
+      "europop",
+      3
+     ],
+     [
+      "pop",
+      3
+     ],
+     [
+      "dance-pop",
+      2
+     ],
+     [
+      "soul",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Boney M",
+   "opgehaald": "2026-12-12"
+  },
+  "bonnie raitt": {
+   "mb": {
+    "begin": "1949-11-08",
+    "begin_gebied": {
+     "id": "6c6a147d-4c26-409c-9d26-543836ed57f8",
+     "iso": null,
+     "naam": "Burbank"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "blues rock",
+      5
+     ],
+     [
+      "rock",
+      4
+     ],
+     [
+      "blue-eyed soul",
+      1
+     ],
+     [
+      "folk",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "singer-songwriter",
+      1
+     ],
+     [
+      "soft rock",
+      1
+     ]
+    ],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "64e1c07d-9f49-4c89-aa27-0b84a6915cf8",
+      "naam": "Various Artists for Children’s Promise",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "5f044dc5-70e4-4bfc-984d-d43de5d059b5",
+      "naam": "Doug Legacy & The Legends of the West",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "ed87203c-a57f-40a1-a24e-ba1af54bb546",
+      "naam": "Roy Orbison and Friends",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "0f0da09c-3940-4cb5-879f-4cea28907810",
+    "naam": "Bonnie Raitt",
+    "sorteernaam": "Raitt, Bonnie",
+    "tags": [
+     [
+      "blues rock",
+      5
+     ],
+     [
+      "rock",
+      4
+     ],
+     [
+      "adult contemporary",
+      2
+     ],
+     [
+      "blue-eyed soul",
+      1
+     ],
+     [
+      "folk",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "singer-songwriter",
+      1
+     ],
+     [
+      "singer/songwriter",
+      1
+     ],
+     [
+      "soft rock",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bonnie Raitt",
+   "opgehaald": "2026-12-12"
+  },
+  "bonnie st claire": {
+   "mb": {
+    "begin": "1949-11-18",
+    "begin_gebied": {
+     "id": "a80f91ca-58c0-42d5-b870-b17d9faba17a",
+     "iso": null,
+     "naam": "Rozenburg"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "ba12f4ea-4968-4273-8735-b6065bf07b5d",
+      "naam": "Bonnie & José",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "531d7894-99ef-43c6-92ad-56ab5145ec06",
+      "naam": "De Born Free Family",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "5d7259b9-d1db-46dd-a006-80e848ff820b",
+    "naam": "Bonnie St. Claire",
+    "sorteernaam": "Saint Claire, Bonnie",
+    "tags": [
+     [
+      "dutch",
+      1
+     ]
+    ],
+    "toelichting": "Dutch singer",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bonnie St. Claire",
+   "opgehaald": "2026-12-12"
+  },
+  "bonnie tyler": {
+   "mb": {
+    "begin": "1951-06-08",
+    "begin_gebied": {
+     "id": "a9f1ec7b-f0dc-431a-b811-9bae1fc5c7de",
+     "iso": null,
+     "naam": "Skewen"
+    },
+    "eind": "2026-07-08",
+    "eind_gebied": {
+     "id": "3b3dd19e-c7aa-46f5-9f1c-ced53f6d52e8",
+     "iso": null,
+     "naam": "Faro"
+    },
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "rock",
+      6
+     ],
+     [
+      "pop",
+      4
+     ],
+     [
+      "pop rock",
+      4
+     ],
+     [
+      "aor",
+      3
+     ],
+     [
+      "country rock",
+      3
+     ],
+     [
+      "arena rock",
+      1
+     ],
+     [
+      "country pop",
+      1
+     ],
+     [
+      "soft rock",
+      1
+     ]
+    ],
+    "geslacht": "Female",
+    "gestopt": true,
+    "land": "GB",
+    "leden": [],
+    "mbid": "0aa8294b-6332-4b65-b677-e3a1f8591d3b",
+    "naam": "Bonnie Tyler",
+    "sorteernaam": "Tyler, Bonnie",
+    "tags": [
+     [
+      "rock",
+      6
+     ],
+     [
+      "pop",
+      4
+     ],
+     [
+      "pop rock",
+      4
+     ],
+     [
+      "aor",
+      3
+     ],
+     [
+      "country rock",
+      3
+     ],
+     [
+      "arena rock",
+      1
+     ],
+     [
+      "country pop",
+      1
+     ],
+     [
+      "female vocals",
+      1
+     ],
+     [
+      "soft rock",
+      1
+     ],
+     [
+      "wagnerian rock",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bonnie Tyler",
+   "opgehaald": "2026-12-12"
+  },
+  "booker t & mgs": {
+   "mb": {
+    "begin": "1962",
+    "begin_gebied": {
+     "id": "c2d96f61-75a4-4375-aed5-6aacb0b6326a",
+     "iso": null,
+     "naam": "Memphis"
+    },
+    "eind": "2012",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "funk",
+      6
+     ],
+     [
+      "soul",
+      5
+     ],
+     [
+      "r&b",
+      4
+     ],
+     [
+      "soul jazz",
+      2
+     ],
+     [
+      "southern soul",
+      2
+     ],
+     [
+      "instrumental rock",
+      1
+     ],
+     [
+      "psychedelic soul",
+      1
+     ],
+     [
+      "soul blues",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "bass guitar",
+       "original"
+      ],
+      "begin": "1962",
+      "eind": "1965",
+      "gestopt": true,
+      "mbid": "9bf33cac-fbce-461b-a681-51653aa1f790",
+      "naam": "Lewie Steinberg",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "original"
+      ],
+      "begin": "1962",
+      "eind": "1971",
+      "gestopt": true,
+      "mbid": "4387a8ed-8a80-453c-a863-73dc0b23900c",
+      "naam": "Steve Cropper",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)",
+       "original"
+      ],
+      "begin": "1962",
+      "eind": "1971",
+      "gestopt": true,
+      "mbid": "1a3be88e-ace6-47e2-b092-66f9314b7e35",
+      "naam": "Al Jackson, Jr.",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass",
+       "eponymous",
+       "guitar",
+       "keyboard",
+       "organ",
+       "original",
+       "piano"
+      ],
+      "begin": "1962",
+      "eind": "1971",
+      "gestopt": true,
+      "mbid": "b0ee191c-7b75-445e-8416-b8f9918d3b6b",
+      "naam": "Booker T. Jones",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1965",
+      "eind": "1971",
+      "gestopt": true,
+      "mbid": "4b0ef982-f53f-4178-a279-c9533e9abdfb",
+      "naam": "Donald “Duck” Dunn",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "1973",
+      "eind": "1975-10-01",
+      "gestopt": true,
+      "mbid": "1a3be88e-ace6-47e2-b092-66f9314b7e35",
+      "naam": "Al Jackson, Jr.",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1973",
+      "eind": "1975",
+      "gestopt": true,
+      "mbid": "d692f503-8a90-4486-b936-f5b20b929901",
+      "naam": "Bobby Manuel",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "organ",
+       "piano"
+      ],
+      "begin": "1973",
+      "eind": "1975",
+      "gestopt": true,
+      "mbid": "7fd0e6a6-26eb-42de-b14e-245c91a6bd8a",
+      "naam": "Carson Whitsett",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1973",
+      "eind": "1977",
+      "gestopt": true,
+      "mbid": "4b0ef982-f53f-4178-a279-c9533e9abdfb",
+      "naam": "Donald “Duck” Dunn",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1975",
+      "eind": "1977",
+      "gestopt": true,
+      "mbid": "4387a8ed-8a80-453c-a863-73dc0b23900c",
+      "naam": "Steve Cropper",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "1975",
+      "eind": "1977",
+      "gestopt": true,
+      "mbid": "395a35fb-3470-4c42-b66c-432c072120c0",
+      "naam": "Willie \"Too Big\" Hall",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass",
+       "eponymous",
+       "guitar",
+       "keyboard",
+       "organ",
+       "piano"
+      ],
+      "begin": "1975",
+      "eind": "1977",
+      "gestopt": true,
+      "mbid": "b0ee191c-7b75-445e-8416-b8f9918d3b6b",
+      "naam": "Booker T. Jones",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "1992",
+      "eind": "1993",
+      "gestopt": true,
+      "mbid": "a3f5bdab-e2d2-415a-a32c-c3168a2fdde3",
+      "naam": "Jim Keltner",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "1994",
+      "eind": "2002",
+      "gestopt": true,
+      "mbid": "84d8eb95-112e-4e6c-a075-78b6f5ce68aa",
+      "naam": "Steve Jordan",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1994",
+      "eind": "2012",
+      "gestopt": true,
+      "mbid": "4387a8ed-8a80-453c-a863-73dc0b23900c",
+      "naam": "Steve Cropper",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1994",
+      "eind": "2012",
+      "gestopt": true,
+      "mbid": "4b0ef982-f53f-4178-a279-c9533e9abdfb",
+      "naam": "Donald “Duck” Dunn",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass",
+       "eponymous",
+       "guitar",
+       "keyboard",
+       "organ",
+       "piano"
+      ],
+      "begin": "1994",
+      "eind": "2012",
+      "gestopt": true,
+      "mbid": "b0ee191c-7b75-445e-8416-b8f9918d3b6b",
+      "naam": "Booker T. Jones",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "2002",
+      "eind": "2012",
+      "gestopt": true,
+      "mbid": "7d9b9240-fcca-42d4-9c71-955746447373",
+      "naam": "Anton Fig",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "2002",
+      "eind": "2012",
+      "gestopt": true,
+      "mbid": "1c9ca603-f4b6-4d54-830e-222c1c0eba66",
+      "naam": "Steve Potts",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "eponymous",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "436557b7-3c62-473a-8cde-3f28fe6899fd",
+      "naam": "忌野清志郎 With Booker T. & the M.G.'s",
+      "richting": "lid",
+      "type": "Group"
+     }
+    ],
+    "mbid": "377015fb-c02f-4b05-960b-e0df6a7ea99e",
+    "naam": "Booker T. & the MG’s",
+    "sorteernaam": "Booker T. & the MG’s",
+    "tags": [
+     [
+      "funk",
+      6
+     ],
+     [
+      "soul",
+      5
+     ],
+     [
+      "r&b",
+      4
+     ],
+     [
+      "rhythm & blues",
+      3
+     ],
+     [
+      "soul jazz",
+      2
+     ],
+     [
+      "southern soul",
+      2
+     ],
+     [
+      "instrumental rock",
+      1
+     ],
+     [
+      "psychedelic soul",
+      1
+     ],
+     [
+      "soul blues",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Booker T & The MG's",
+   "opgehaald": "2026-12-12"
+  },
+  "boomtown rats": {
+   "mb": {
+    "begin": "1975",
+    "begin_gebied": null,
+    "eind": "1986",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "390b05d4-11ec-3bce-a343-703a366b34a5",
+     "iso": "IE",
+     "naam": "Ireland"
+    },
+    "genres": [
+     [
+      "post-punk",
+      5
+     ],
+     [
+      "new wave",
+      4
+     ],
+     [
+      "pop rock",
+      3
+     ],
+     [
+      "punk rock",
+      3
+     ],
+     [
+      "art punk",
+      2
+     ],
+     [
+      "power pop",
+      2
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "IE",
+    "leden": [
+     {
+      "attributen": [
+       "bass",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "250c0087-28a5-435d-a427-b7983a948dd2",
+      "naam": "Pete Briquette",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "7f473488-6bef-4962-8858-d9e258f20aa6",
+      "naam": "Gerry Cott",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "14d9ae1d-8b52-4344-8a81-4d645a1c8a80",
+      "naam": "Simon Crowe",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "keyboard",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "c2a918a2-ac02-489d-a35d-38594469f7bb",
+      "naam": "Johnnie Fingers",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "keyboard"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "c2a918a2-ac02-489d-a35d-38594469f7bb",
+      "naam": "Johnnie Fingers",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "lead vocals",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b16373b3-bae0-4926-bb17-1d68c4f7b052",
+      "naam": "Bob Geldof",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "42dd25c5-168e-4878-9b8a-20e2c36d161d",
+      "naam": "Gung-Ho",
+      "richting": "lid",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "5d902305-4425-4cdd-8f3e-3a94f9d6fcb1",
+      "naam": "Garry Roberts",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "47aa3e97-f623-4472-8e54-da886c6a6e20",
+    "naam": "The Boomtown Rats",
+    "sorteernaam": "Boomtown Rats, The",
+    "tags": [
+     [
+      "post-punk",
+      5
+     ],
+     [
+      "new wave",
+      4
+     ],
+     [
+      "pop rock",
+      3
+     ],
+     [
+      "punk rock",
+      3
+     ],
+     [
+      "art punk",
+      2
+     ],
+     [
+      "power pop",
+      2
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Boomtown Rats",
+   "opgehaald": "2026-12-12"
+  },
+  "boris gardiner": {
+   "mb": {
+    "begin": "1943-01-13",
+    "begin_gebied": {
+     "id": "10392b83-732a-4104-9524-27a168b2a3a7",
+     "iso": null,
+     "naam": "Rollington Town"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "2dd47a64-91d5-3b13-bc94-80043ed063d7",
+     "iso": "JM",
+     "naam": "Jamaica"
+    },
+    "genres": [
+     [
+      "lovers rock",
+      1
+     ],
+     [
+      "reggae",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "JM",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "7bcf8b20-72a6-48b1-bad3-b28869090dda",
+      "naam": "The Upsetters",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a4bd5b20-8b17-4cd7-b35d-3be89464592f",
+      "naam": "The Boris Gardiner Happening",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "387ccf79-f574-484e-8fa7-0d41f15237fd",
+      "naam": "Boris Gardiner & The Love People",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "90f32cb5-6aa2-4750-bee5-47c3a703214d",
+      "naam": "Harry J. All Stars",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8558588b-28a9-41a9-a840-d368f441ee93",
+      "naam": "The Fabulous Five Inc.",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e38e58a0-42e4-4ad0-9d9b-db760d10133c",
+      "naam": "Sound Dimension",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "76b6089c-c89f-4962-beab-08f475db6014",
+      "naam": "The Rhythm Aces",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "ae15e0d3-3d92-4fd5-b232-f3c270416c0b",
+    "naam": "Boris Gardiner",
+    "sorteernaam": "Gardiner, Boris",
+    "tags": [
+     [
+      "classic pop and rock",
+      1
+     ],
+     [
+      "jamaican",
+      1
+     ],
+     [
+      "lovers rock",
+      1
+     ],
+     [
+      "reggae",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Boris Gardiner",
+   "opgehaald": "2026-12-12"
+  },
+  "boston": {
+   "mb": {
+    "begin": "1975",
+    "begin_gebied": {
+     "id": "e331bfdf-b908-429c-a79b-710cf9c06abb",
+     "iso": null,
+     "naam": "Boston"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "e331bfdf-b908-429c-a79b-710cf9c06abb",
+     "iso": null,
+     "naam": "Boston"
+    },
+    "genres": [
+     [
+      "hard rock",
+      11
+     ],
+     [
+      "rock",
+      9
+     ],
+     [
+      "aor",
+      6
+     ],
+     [
+      "progressive rock",
+      3
+     ],
+     [
+      "art rock",
+      2
+     ],
+     [
+      "classic rock",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "rock and roll",
+      2
+     ],
+     [
+      "soft rock",
+      2
+     ],
+     [
+      "arena rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": "1969",
+      "eind": "1975",
+      "gestopt": true,
+      "mbid": "d3866fc3-02ae-4db1-b552-9e3c6146917f",
+      "naam": "Jim Masdea",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": "1969",
+      "eind": "1980",
+      "gestopt": true,
+      "mbid": "cda1fc6a-216c-4646-a350-a9fbc8be23c8",
+      "naam": "Barry Goudreau",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": "1969",
+      "eind": "1990",
+      "gestopt": true,
+      "mbid": "ab534a7b-e5a4-45d4-bcec-d2f932c97edf",
+      "naam": "Brad Delp",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": "1969",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "7d2f744e-4a28-4fff-be97-684fdd4ef881",
+      "naam": "Tom Scholz",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "1975",
+      "eind": "1982",
+      "gestopt": true,
+      "mbid": "d887a1ac-8ae9-4ede-acab-c1d2909565ac",
+      "naam": "Sib Hashian",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1976",
+      "eind": "1980",
+      "gestopt": true,
+      "mbid": "fe004100-05af-4115-a26e-728804cca3da",
+      "naam": "Fran Sheehan",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1983",
+      "eind": "1988",
+      "gestopt": true,
+      "mbid": "d3866fc3-02ae-4db1-b552-9e3c6146917f",
+      "naam": "Jim Masdea",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1987",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b8fd92d6-7242-48bc-a442-cff7559ac4b3",
+      "naam": "Gary Pihl",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1990",
+      "eind": "2006",
+      "gestopt": true,
+      "mbid": "5e4d560c-78a2-4a44-aed2-af66dc85cff2",
+      "naam": "Fran Cosmo",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1994",
+      "eind": "2007",
+      "gestopt": true,
+      "mbid": "ab534a7b-e5a4-45d4-bcec-d2f932c97edf",
+      "naam": "Brad Delp",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1997",
+      "eind": "2006",
+      "gestopt": true,
+      "mbid": "11e4ab80-8761-4261-9e76-c5133b2e1938",
+      "naam": "Anthony Cosmo",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "2001",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "5f5e83d3-7cf0-48ef-97b1-43b9d159b374",
+      "naam": "Kimberley Dahme",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "2002",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "80b40e14-52c8-4ced-ab9e-040f837b4b27",
+      "naam": "Jeff Neal",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "2007",
+      "eind": "2011",
+      "gestopt": true,
+      "mbid": "85c1c519-8f3a-48b4-9178-e8c54b13ccc7",
+      "naam": "Michael Sweet",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "lead vocals"
+      ],
+      "begin": "2008",
+      "eind": "2026",
+      "gestopt": true,
+      "mbid": "06050d42-ffff-4082-b40c-0fafe7199387",
+      "naam": "Tommy DeCarlo",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "0d8b0d50-e4cf-4da4-965d-f24c58ec3268",
+    "naam": "Boston",
+    "sorteernaam": "Boston",
+    "tags": [
+     [
+      "hard rock",
+      11
+     ],
+     [
+      "rock",
+      9
+     ],
+     [
+      "aor",
+      6
+     ],
+     [
+      "american",
+      3
+     ],
+     [
+      "progressive rock",
+      3
+     ],
+     [
+      "anthemic",
+      2
+     ],
+     [
+      "art rock",
+      2
+     ],
+     [
+      "classic rock",
+      2
+     ],
+     [
+      "duplicate recordings",
+      2
+     ],
+     [
+      "energetic",
+      2
+     ]
+    ],
+    "toelichting": "US rock band",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Boston",
+   "opgehaald": "2026-12-12"
+  },
+  "bots": {
+   "mb": {
+    "begin": "1974",
+    "begin_gebied": null,
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [
+     [
+      "folk rock",
+      1
+     ],
+     [
+      "nederpop",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "25981b32-ed7d-402e-af93-6e6ab8c8a77e",
+      "naam": "Ferd Berger",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "815b502f-8ff0-46b7-bcbe-66edc2a615c9",
+      "naam": "Broer Bogaart",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "29194e9d-0bdd-4b43-80af-f7cc8cbd5d5a",
+      "naam": "Sjoerd van Bommel",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "c446be74-57a6-45f5-a1cb-bf2fc74a3871",
+      "naam": "Bonkie Bongaerts",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "53329545-29f2-4065-8508-1429067d6ca7",
+      "naam": "Kees Buenen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "5e5e3e35-629d-45ef-a7d0-ee13868a5522",
+      "naam": "Piet Engel",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "21211ac3-f903-4406-bb2d-e8fd0e60d0fd",
+      "naam": "Noutd Janssen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f5dbd816-ad6f-4fb9-b4dc-edf7e4603b2b",
+      "naam": "Floris Teunissen van Manen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "32f9609d-df0b-499b-b167-b61b75affbda",
+      "naam": "Floris van Manen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "c6dcb877-d309-4fca-83b0-e38b04d979ea",
+      "naam": "Sjors van de Molengraft",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a4a50fbe-e630-4689-95e8-55b39e5c2943",
+      "naam": "Hans Sanders",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e67ac5e7-7709-4fd9-83c7-a1d37cccd7e3",
+      "naam": "Peter de Vries",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "a117e00f-4c8a-483e-a102-c4f0ac1930d9",
+    "naam": "Bots",
+    "sorteernaam": "Bots",
+    "tags": [
+     [
+      "folk rock",
+      1
+     ],
+     [
+      "nederpop",
+      1
+     ]
+    ],
+    "toelichting": "Dutch band",
+    "type": "Group"
+   },
+   "methode": "opname",
+   "naam": "Bots",
+   "opgehaald": "2026-12-12"
+  },
+  "boudewijn de groot": {
+   "mb": {
+    "begin": "1944-05-20",
+    "begin_gebied": {
+     "id": "c0448520-84ef-441e-9320-cd7fd21004c3",
+     "iso": null,
+     "naam": "Jakarta"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [
+     [
+      "contemporary folk",
+      2
+     ],
+     [
+      "singer-songwriter",
+      2
+     ],
+     [
+      "folk",
+      1
+     ],
+     [
+      "kleinkunst",
+      1
+     ],
+     [
+      "nederpop",
+      1
+     ],
+     [
+      "pop",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [
+       "guitar",
+       "lead vocals",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "dc781c2b-f2a0-4151-9e86-087164575e68",
+      "naam": "The Tower",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "dc781c2b-f2a0-4151-9e86-087164575e68",
+      "naam": "The Tower",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "lead vocals"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "dc781c2b-f2a0-4151-9e86-087164575e68",
+      "naam": "The Tower",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b921c9de-b5e7-4880-a45f-35ee3f0b5b8e",
+      "naam": "Vreemde Kostgangers",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "lead vocals"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b921c9de-b5e7-4880-a45f-35ee3f0b5b8e",
+      "naam": "Vreemde Kostgangers",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "eb4b6d16-9d9d-481e-85ad-fd972827bc91",
+    "naam": "Boudewijn de Groot",
+    "sorteernaam": "Groot, Boudewijn de",
+    "tags": [
+     [
+      "contemporary folk",
+      2
+     ],
+     [
+      "singer-songwriter",
+      2
+     ],
+     [
+      "dutch",
+      1
+     ],
+     [
+      "folk",
+      1
+     ],
+     [
+      "kleinkunst",
+      1
+     ],
+     [
+      "nederpop",
+      1
+     ],
+     [
+      "pop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Boudewijn De Groot",
+   "opgehaald": "2026-12-12"
+  },
+  "box tops": {
+   "mb": {
+    "begin": "1967",
+    "begin_gebied": {
+     "id": "c2d96f61-75a4-4375-aed5-6aacb0b6326a",
+     "iso": null,
+     "naam": "Memphis"
+    },
+    "eind": "2010",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "blue-eyed soul",
+      2
+     ],
+     [
+      "mod",
+      2
+     ],
+     [
+      "pop soul",
+      2
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1968",
+      "eind": "1969",
+      "gestopt": true,
+      "mbid": "6eb5a9ff-d254-4340-a511-42e9100f1cf2",
+      "naam": "Rick Allen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1968",
+      "eind": "1969",
+      "gestopt": true,
+      "mbid": "0ba05068-ad4a-46ab-af81-42f10158a6dc",
+      "naam": "Tom Boggs",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1969",
+      "eind": "1970",
+      "gestopt": true,
+      "mbid": "42226766-9c7d-4092-ad1d-7964e11c72ff",
+      "naam": "Harold Cloud",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1969",
+      "eind": "1970",
+      "gestopt": true,
+      "mbid": "6e2fc639-9940-433c-9694-64399b0bb2db",
+      "naam": "Bobby Guidotti",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1969",
+      "eind": "1970",
+      "gestopt": true,
+      "mbid": "53295011-b2bf-494a-925b-845f53426cf3",
+      "naam": "Swain Schaefer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1996",
+      "eind": "1999",
+      "gestopt": true,
+      "mbid": "f410bc12-b899-4f07-b798-ec1711425194",
+      "naam": "John Evans",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "membranophone"
+      ],
+      "begin": "1996",
+      "eind": "2010",
+      "gestopt": true,
+      "mbid": "19e48818-d943-4ab8-925f-0fa326837152",
+      "naam": "Danny Smythe",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1996",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "01c6e8f9-a954-4d1f-b0c3-d6911143fe1e",
+      "naam": "Bill Cunningham",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "1968",
+      "gestopt": true,
+      "mbid": "f410bc12-b899-4f07-b798-ec1711425194",
+      "naam": "John Evans",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "1968",
+      "gestopt": true,
+      "mbid": "19e48818-d943-4ab8-925f-0fa326837152",
+      "naam": "Danny Smythe",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "1969",
+      "gestopt": true,
+      "mbid": "01c6e8f9-a954-4d1f-b0c3-d6911143fe1e",
+      "naam": "Bill Cunningham",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "lead vocals"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "18b2f43a-fc98-4aab-b69c-eaaba41fecbc",
+      "naam": "Alex Chilton",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "db38b46f-0f06-477e-9da3-de3b33167384",
+      "naam": "Gary Talley",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "1c78ab62-db33-4433-8d0b-7c8dcf1849c2",
+    "naam": "The Box Tops",
+    "sorteernaam": "Box Tops, The",
+    "tags": [
+     [
+      "blue-eyed soul",
+      2
+     ],
+     [
+      "mod",
+      2
+     ],
+     [
+      "pop soul",
+      2
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "rock",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Box Tops",
+   "opgehaald": "2026-12-12"
+  },
+  "boxer rebellion": {
+   "mb": {
+    "begin": "2002",
+    "begin_gebied": {
+     "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+     "iso": null,
+     "naam": "London"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "alternative rock",
+      1
+     ],
+     [
+      "indie folk",
+      1
+     ],
+     [
+      "indie pop",
+      1
+     ],
+     [
+      "indie rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [
+       "electric guitar",
+       "original"
+      ],
+      "begin": "2002",
+      "eind": "2014-04-29",
+      "gestopt": true,
+      "mbid": "62549107-8346-47bb-9cfe-1ed7aeb0f958",
+      "naam": "Todd Howe",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric bass guitar",
+       "original"
+      ],
+      "begin": "2002",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d52022b6-4713-4190-ac2b-92d25480cabd",
+      "naam": "Adam Harrison",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)",
+       "original"
+      ],
+      "begin": "2002",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "394498d6-3dec-4ce2-835d-940a42d44849",
+      "naam": "Piers Hewitt",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "lead vocals",
+       "original"
+      ],
+      "begin": "2002",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e86f4fbe-5e81-4932-8ded-b38457f35c46",
+      "naam": "Nathan Nicholson",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric guitar",
+       "original"
+      ],
+      "begin": "2002",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e86f4fbe-5e81-4932-8ded-b38457f35c46",
+      "naam": "Nathan Nicholson",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric guitar"
+      ],
+      "begin": "2014-08-12",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "85962768-3af2-4f00-8263-e1f25dba998e",
+      "naam": "Andrew Smith",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "2c7dcadf-60cd-4e5b-8147-a352fd3408c7",
+    "naam": "The Boxer Rebellion",
+    "sorteernaam": "Boxer Rebellion, The",
+    "tags": [
+     [
+      "adam harrison",
+      1
+     ],
+     [
+      "alternative rock",
+      1
+     ],
+     [
+      "code red",
+      1
+     ],
+     [
+      "ethan johns",
+      1
+     ],
+     [
+      "evacuate",
+      1
+     ],
+     [
+      "exits",
+      1
+     ],
+     [
+      "indie folk",
+      1
+     ],
+     [
+      "indie pop",
+      1
+     ],
+     [
+      "indie rock",
+      1
+     ],
+     [
+      "nathan nicholson",
+      1
+     ]
+    ],
+    "toelichting": "London alternative rock band",
+    "type": "Group"
+   },
+   "methode": "opname",
+   "naam": "Boxer Rebellion",
+   "opgehaald": "2026-12-12"
+  },
+  "boystown gang": {
+   "mb": {
+    "begin": "1980",
+    "begin_gebied": {
+     "id": "83f22bb6-4631-443c-bace-9fae8540362a",
+     "iso": null,
+     "naam": "San Francisco"
+    },
+    "eind": "1984",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "disco",
+      2
+     ],
+     [
+      "hi-nrg",
+      2
+     ],
+     [
+      "electronic",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "6bf15a46-1b48-4f34-b591-f8c03974078d",
+      "naam": "Cynthia Manley",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "51dc25c7-0770-492d-8a69-0d847c11a889",
+      "naam": "Jackson Moore",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "4d35ec15-f23a-4358-852a-3a5d5dd27e1b",
+    "naam": "Boys Town Gang",
+    "sorteernaam": "Boys Town Gang",
+    "tags": [
+     [
+      "disco",
+      2
+     ],
+     [
+      "hi-nrg",
+      2
+     ],
+     [
+      "electronic",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "opname",
+   "naam": "Boystown Gang",
+   "opgehaald": "2026-12-12"
+  },
+  "boyzone": {
+   "mb": {
+    "begin": "1993",
+    "begin_gebied": {
+     "id": "462e7952-4fa9-43cd-bc24-2c5c9cd5dd47",
+     "iso": null,
+     "naam": "Dublin"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "390b05d4-11ec-3bce-a343-703a366b34a5",
+     "iso": "IE",
+     "naam": "Ireland"
+    },
+    "genres": [
+     [
+      "pop",
+      4
+     ],
+     [
+      "ballad",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "IE",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "2009-10-10",
+      "gestopt": true,
+      "mbid": "ee249e90-54a1-4102-8d4a-0b11fdcd1be7",
+      "naam": "Stephen Gately",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "eaf226c8-8f10-4675-8186-098455ea3445",
+      "naam": "Keith Duffy",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "ceac9430-c271-41e4-83a3-111e7a0a936b",
+      "naam": "Mikey Graham",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f1cd545b-f17b-4d3a-98de-68b695bfe211",
+      "naam": "Ronan Keating",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f687fe0e-76b1-484d-82c4-3c8aaa777961",
+      "naam": "Shane Lynch",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "5523ed49-38bc-44fa-8670-2a9c354de0b1",
+    "naam": "Boyzone",
+    "sorteernaam": "Boyzone",
+    "tags": [
+     [
+      "pop",
+      4
+     ],
+     [
+      "ballad",
+      1
+     ],
+     [
+      "boy band",
+      1
+     ],
+     [
+      "classic pop and rock",
+      1
+     ],
+     [
+      "irish",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Boyzone",
+   "opgehaald": "2026-12-12"
+  },
+  "boz scaggs": {
+   "mb": {
+    "begin": "1944-06-08",
+    "begin_gebied": {
+     "id": "e794c48d-2e18-4e1a-830c-cdf24a4ba07c",
+     "iso": null,
+     "naam": "Canton"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "rock",
+      2
+     ],
+     [
+      "blue-eyed soul",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "smooth soul",
+      1
+     ],
+     [
+      "yacht rock",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "1968",
+      "gestopt": true,
+      "mbid": "e57f0cac-4f56-473c-8d7e-d93f753fd586",
+      "naam": "Steve Miller Band",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8d1347bf-9d9b-40c2-bf7f-b378310fd901",
+      "naam": "The Fabulous Knight Trains",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "947a11b5-95cc-474a-8f14-3b542ccb9e55",
+      "naam": "The Ardells",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b4331379-c3b0-42be-881c-d1fd9ad59372",
+      "naam": "The Marksmen",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "ee6bf8e3-32ad-48c6-af37-92b26db3fea4",
+      "naam": "The Merrymen",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "efbce1d2-a794-4484-8bea-46d99516b27b",
+      "naam": "The Dukes of September",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "18a33653-bbaf-4aa7-884c-73f02a7a4515",
+    "naam": "Boz Scaggs",
+    "sorteernaam": "Scaggs, Boz",
+    "tags": [
+     [
+      "rock",
+      2
+     ],
+     [
+      "adult contemporary",
+      1
+     ],
+     [
+      "blue-eyed soul",
+      1
+     ],
+     [
+      "classic pop and rock",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "rhythm & blues",
+      1
+     ],
+     [
+      "smooth soul",
+      1
+     ],
+     [
+      "yacht rock",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Boz Scaggs",
+   "opgehaald": "2026-12-12"
+  },
+  "bradley cooper": {
+   "mb": {
+    "begin": "1975-01-05",
+    "begin_gebied": {
+     "id": "0eeb01c2-6e31-46ad-96b8-319749f731d2",
+     "iso": null,
+     "naam": "Philadelphia"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "pop",
+      2
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [],
+    "mbid": "cbe7746f-d4b4-4f0d-a435-1aa181d97b1b",
+    "naam": "Bradley Cooper",
+    "sorteernaam": "Cooper, Bradley",
+    "tags": [
+     [
+      "pop",
+      2
+     ],
+     [
+      "english",
+      1
+     ],
+     [
+      "philadelphia",
+      1
+     ],
+     [
+      "usa",
+      1
+     ]
+    ],
+    "toelichting": "actor",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bradley Cooper",
+   "opgehaald": "2026-12-12"
+  },
+  "brainbox": {
+   "mb": {
+    "begin": "1968",
+    "begin_gebied": {
+     "id": "e8e317a1-268c-4e46-9db1-f10af959ffca",
+     "iso": null,
+     "naam": "Amsterdam"
+    },
+    "eind": "1972",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [
+     [
+      "rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1971",
+      "eind": "1972",
+      "gestopt": true,
+      "mbid": "38753f75-56df-4f2a-8f40-923cb3b45c98",
+      "naam": "Robert Verwey",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e36f6749-cf76-469e-9dd9-f9195c326928",
+      "naam": "Jan Akkerman",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "ea20ea40-59f2-47d0-aff9-76361b868514",
+      "naam": "Michel van Dijk",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "2127631b-4993-44c0-a8f2-036b22c2dcd2",
+      "naam": "Cees van der Laarse",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "75fb55fe-7b17-4edb-82ca-04b18231e3de",
+      "naam": "Pierre van der Linden",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "0457e31a-3943-4ee3-99ea-836fcf93831a",
+      "naam": "Kaz Lux",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "360d4944-ed77-4501-bef9-e46ad64d7575",
+      "naam": "Herman Meyer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b1d4fb8d-f3e7-4b2e-838e-33517cba1b7b",
+      "naam": "Rudy de Queljoe",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "7db4ef30-bcda-45fc-88b8-207736862bc2",
+      "naam": "André Reijnen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e2be6b4f-9655-4bef-b465-316d40336635",
+      "naam": "Shell Schellekens",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "79b92b66-cd2d-41ec-94e1-8a92e86bedce",
+      "naam": "John Schuursma",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "482bdfa3-d9d9-45a9-a8e7-b3c6b660a918",
+      "naam": "Frans Smit",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "1ad29893-7ecc-462b-99e5-70577a682970",
+    "naam": "Brainbox",
+    "sorteernaam": "Brainbox",
+    "tags": [
+     [
+      "rock",
+      1
+     ]
+    ],
+    "toelichting": "Dutch rock band",
+    "type": "Group"
+   },
+   "methode": "opname",
+   "naam": "Brainbox",
+   "opgehaald": "2026-12-12"
+  },
+  "bram tchaikovski": {
+   "methode": "geen",
+   "naam": "Bram Tchaikovski",
+   "opgehaald": "2026-12-12"
+  },
+  "bram vermeulen": {
+   "mb": {
+    "begin": "1946-10-13",
+    "begin_gebied": {
+     "id": "1bf52e6e-d46b-4013-9427-3ad4446ecbc0",
+     "iso": null,
+     "naam": "Den Haag"
+    },
+    "eind": "2004-09-04",
+    "eind_gebied": {
+     "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+     "iso": "IT",
+     "naam": "Italy"
+    },
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [
+     [
+      "kleinkunst",
+      1
+     ],
+     [
+      "nederpop",
+      1
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "singer-songwriter",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": true,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": "1980",
+      "eind": null,
+      "gestopt": true,
+      "mbid": "1e4a85c5-7943-4385-ba89-6e3fc8bb7ea1",
+      "naam": "Bram Vermeulen & De Toekomst",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "33a2f419-f3ee-445a-aa86-df127a0d39ee",
+      "naam": "Neerlands Hoop in Bange Dagen",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "42b56d3c-d983-4be4-9c6c-e50f61df5ff9",
+      "naam": "Rick Nolov meets Bram Vermeulen",
+      "richting": "groep",
+      "type": null
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b54e7f50-8b9f-4db9-a079-6699b253a139",
+      "naam": "Slight Ache",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "5b0742a3-3a8d-4fea-afe9-902e17de7402",
+    "naam": "Bram Vermeulen",
+    "sorteernaam": "Vermeulen, Bram",
+    "tags": [
+     [
+      "dutch",
+      1
+     ],
+     [
+      "kleinkunst",
+      1
+     ],
+     [
+      "nederpop",
+      1
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "singer-songwriter",
+      1
+     ]
+    ],
+    "toelichting": "singer, pianist, composer",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bram Vermeulen",
+   "opgehaald": "2026-12-12"
+  },
+  "brazil 66": {
+   "methode": "geen",
+   "naam": "Brazil '66",
+   "opgehaald": "2026-12-12"
+  },
+  "bread": {
+   "mb": {
+    "begin": "1968",
+    "begin_gebied": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "iso": null,
+     "naam": "Los Angeles"
+    },
+    "eind": "1977",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "soft rock",
+      4
+     ],
+     [
+      "rock",
+      3
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "yacht rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1968",
+      "eind": "1972",
+      "gestopt": true,
+      "mbid": "4a7841c2-a91f-4008-a10d-9a7a6e37ac89",
+      "naam": "Robb Royer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1970",
+      "eind": "1973-05",
+      "gestopt": true,
+      "mbid": "3d060a0b-8215-48ba-8b64-7cf6a1b85ddb",
+      "naam": "Michael Botts",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1972",
+      "eind": "1973-05",
+      "gestopt": true,
+      "mbid": "5bdf4fa0-0c8c-4216-a4d9-97092c107a64",
+      "naam": "Larry Knechtel",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d51a9033-a21a-4975-90a2-86078287cd4b",
+      "naam": "David Gates",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8a360e61-0dcb-4e29-91d1-c54ebb70568c",
+      "naam": "James Griffin",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "e3bcf587-a354-4723-a2d3-1c679d6571ea",
+    "naam": "Bread",
+    "sorteernaam": "Bread",
+    "tags": [
+     [
+      "soft rock",
+      4
+     ],
+     [
+      "rock",
+      3
+     ],
+     [
+      "classic pop and rock",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "yacht rock",
+      1
+     ]
+    ],
+    "toelichting": "American soft rock band",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bread",
+   "opgehaald": "2026-12-12"
+  },
+  "brenda lee": {
+   "mb": {
+    "begin": "1944-12-11",
+    "begin_gebied": {
+     "id": "26e0e534-19ea-4645-bfb3-1aa4e83a4046",
+     "iso": null,
+     "naam": "Atlanta"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "e68879f9-bd95-41ff-96ba-c082ff37cc74",
+     "iso": null,
+     "naam": "Nashville"
+    },
+    "genres": [
+     [
+      "pop",
+      4
+     ],
+     [
+      "country",
+      2
+     ],
+     [
+      "rock",
+      1
+     ],
+     [
+      "rock and roll",
+      1
+     ],
+     [
+      "rockabilly",
+      1
+     ]
+    ],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "US",
+    "leden": [],
+    "mbid": "6ca4886a-8f77-4133-b404-46fb3908e24a",
+    "naam": "Brenda Lee",
+    "sorteernaam": "Lee, Brenda",
+    "tags": [
+     [
+      "pop",
+      4
+     ],
+     [
+      "country",
+      2
+     ],
+     [
+      "2008 universal fire victim",
+      1
+     ],
+     [
+      "american",
+      1
+     ],
+     [
+      "classic pop and rock",
+      1
+     ],
+     [
+      "rock",
+      1
+     ],
+     [
+      "rock and roll",
+      1
+     ],
+     [
+      "rockabilly",
+      1
+     ]
+    ],
+    "toelichting": "1960s American singer",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Brenda Lee",
+   "opgehaald": "2026-12-12"
+  },
+  "brian hyland": {
+   "mb": {
+    "begin": "1943-11-12",
+    "begin_gebied": {
+     "id": "74e50e58-5deb-4b99-93a2-decbb365c07f",
+     "iso": null,
+     "naam": "New York"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "pop",
+      3
+     ],
+     [
+      "pop rock",
+      3
+     ],
+     [
+      "teen pop",
+      3
+     ],
+     [
+      "bubblegum pop",
+      2
+     ],
+     [
+      "brill building",
+      1
+     ],
+     [
+      "sunshine pop",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8a4ab9f5-21d2-4aa9-b130-bfc7c0ad4ec3",
+      "naam": "Hy-Shan",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "1de9c97e-2409-409b-bf99-3ae711af6e4e",
+    "naam": "Brian Hyland",
+    "sorteernaam": "Hyland, Brian",
+    "tags": [
+     [
+      "pop",
+      3
+     ],
+     [
+      "pop rock",
+      3
+     ],
+     [
+      "teen pop",
+      3
+     ],
+     [
+      "bubblegum pop",
+      2
+     ],
+     [
+      "2008 universal fire victim",
+      1
+     ],
+     [
+      "brill building",
+      1
+     ],
+     [
+      "bubblegum",
+      1
+     ],
+     [
+      "novelty",
+      1
+     ],
+     [
+      "sunshine pop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Brian Hyland",
+   "opgehaald": "2026-12-12"
+  },
+  "brian may": {
+   "mb": {
+    "begin": "1947-07-19",
+    "begin_gebied": {
+     "id": "ebcc2d4b-d99a-4587-bb0f-d77bd37f4955",
+     "iso": null,
+     "naam": "Hampton"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "rock",
+      5
+     ],
+     [
+      "glam rock",
+      2
+     ],
+     [
+      "hard rock",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "heavy metal",
+      1
+     ],
+     [
+      "metal",
+      1
+     ],
+     [
+      "progressive rock",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1964",
+      "eind": "1968",
+      "gestopt": true,
+      "mbid": "d70c6faa-9fb7-470f-8250-c36f05a76d6b",
+      "naam": "1984",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": "1968",
+      "eind": "1970",
+      "gestopt": true,
+      "mbid": "41337bb4-2ca9-42a9-8409-daf0081f004e",
+      "naam": "Smile",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "background vocals",
+       "guitar",
+       "original"
+      ],
+      "begin": "1970",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+      "naam": "Queen",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "additional",
+       "guitar"
+      ],
+      "begin": "1991",
+      "eind": "1991",
+      "gestopt": true,
+      "mbid": "bc57af6d-769b-490e-822d-94fab4afc135",
+      "naam": "Hale & Pace and the Stonkers",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "additional",
+       "keyboard"
+      ],
+      "begin": "1991",
+      "eind": "1991",
+      "gestopt": true,
+      "mbid": "bc57af6d-769b-490e-822d-94fab4afc135",
+      "naam": "Hale & Pace and the Stonkers",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9dcffd99-eca6-4a09-8dbd-c6c4ed2f20fd",
+      "naam": "Queen + Paul Rodgers",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "85aefc0a-a3ba-4524-8664-ec89bf42146e",
+      "naam": "Rock Therapy",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "817c0792-e06d-44ce-870f-40b8ec6a54d8",
+      "naam": "Artists United for Nature",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "7e07a487-5438-4128-b2d0-f0f18ac08384",
+      "naam": "Queen + Adam Lambert",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "da346a4f-12cf-48d4-9d75-5daa3a48d2eb",
+      "naam": "Brian May & Friends",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "6d1c3698-6ef2-4f67-b626-fa16e2c69c8e",
+      "naam": "Mark Knopfler’s Guitar Heroes",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "lead vocals",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "dfcf7b21-6f1d-417d-ac23-91e62aeea14a",
+      "naam": "The Brian May Band",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "dfcf7b21-6f1d-417d-ac23-91e62aeea14a",
+      "naam": "The Brian May Band",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "6d24f102-5c43-453a-8664-4ee092f441cf",
+    "naam": "Brian May",
+    "sorteernaam": "May, Brian",
+    "tags": [
+     [
+      "rock",
+      5
+     ],
+     [
+      "english",
+      3
+     ],
+     [
+      "british",
+      2
+     ],
+     [
+      "glam rock",
+      2
+     ],
+     [
+      "hard rock",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "uk",
+      2
+     ],
+     [
+      "heavy metal",
+      1
+     ],
+     [
+      "metal",
+      1
+     ],
+     [
+      "progressive rock",
+      1
+     ]
+    ],
+    "toelichting": "Queen guitarist",
+    "type": "Person"
+   },
+   "methode": "opname",
+   "naam": "Brian May",
+   "opgehaald": "2026-12-12"
+  },
+  "brighouse & rastrick brass band": {
+   "mb": {
+    "begin": "1881",
+    "begin_gebied": {
+     "id": "94f5bc57-0b32-413f-a459-851cb238657d",
+     "iso": null,
+     "naam": "Calderdale"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "big band",
+      1
+     ],
+     [
+      "brass band",
+      1
+     ],
+     [
+      "instrumental",
+      1
+     ],
+     [
+      "orchestral",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [
+       "euphonium"
+      ],
+      "begin": "2018-09",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "0f633889-752f-4387-bc56-f45b63a2b854",
+      "naam": "Chris Robertson",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "trombone"
+      ],
+      "begin": "2020-01",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "391ccd95-6383-4c62-a748-be325ea8fb37",
+      "naam": "Ellena Newton",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "cornet"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "af9cee56-bf30-45ce-ad06-357dacb0f2da",
+      "naam": "Martin Irwin",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "cornet",
+       "principal"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "2db6ae07-6e1e-4096-b0ae-a02eb9fae32e",
+      "naam": "Tom Smith",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "euphonium"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e8d912e1-0aaa-4922-adc9-b6f0916d8a96",
+      "naam": "Daniel Thomas",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "cornet",
+       "principal"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "eebea080-b8db-4e2e-b927-e792ddaa3ed5",
+      "naam": "Nicholas Payne",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "0f6b4b28-9f33-4fde-9e31-d47f7a77ef60",
+    "naam": "Brighouse and Rastrick Band",
+    "sorteernaam": "Brighouse and Rastrick Band",
+    "tags": [
+     [
+      "big band",
+      1
+     ],
+     [
+      "brass band",
+      1
+     ],
+     [
+      "instrumental",
+      1
+     ],
+     [
+      "orchestral",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "opname",
+   "naam": "Brighouse & Rastrick Brass Band",
+   "opgehaald": "2026-12-12"
+  },
+  "brigitte kaandorp": {
+   "mb": {
+    "begin": "1962-03-10",
+    "begin_gebied": {
+     "id": "9e2a34db-dd12-433b-b61b-cd1e16f5a480",
+     "iso": null,
+     "naam": "Haarlem"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "NL",
+    "leden": [],
+    "mbid": "d0250e15-307f-49b8-9ce9-8a5766f316ae",
+    "naam": "Brigitte Kaandorp",
+    "sorteernaam": "Kaandorp, Brigitte",
+    "tags": [],
+    "toelichting": "comedian and cabaret artist",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Brigitte Kaandorp",
+   "opgehaald": "2026-12-12"
+  },
+  "britney spears": {
+   "mb": {
+    "begin": "1981-12-02",
+    "begin_gebied": {
+     "id": "ff7eb755-8d72-447f-a5f2-d7a4350cafd5",
+     "iso": null,
+     "naam": "McComb"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "pop",
+      26
+     ],
+     [
+      "teen pop",
+      9
+     ],
+     [
+      "dance-pop",
+      7
+     ],
+     [
+      "electropop",
+      5
+     ],
+     [
+      "electro house",
+      4
+     ],
+     [
+      "contemporary r&b",
+      1
+     ],
+     [
+      "dance",
+      1
+     ]
+    ],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1997",
+      "eind": "1997",
+      "gestopt": true,
+      "mbid": "ec2c576a-cbc6-401b-add4-06f0cda5a1e4",
+      "naam": "Innosense",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "14bf21c7-8ff5-433a-a6b7-69cf8e8f3899",
+      "naam": "Artists Against AIDS Worldwide",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "45a663b5-b1cb-4a91-bff6-2bef7bbfdd76",
+    "naam": "Britney Spears",
+    "sorteernaam": "Spears, Britney",
+    "tags": [
+     [
+      "pop",
+      26
+     ],
+     [
+      "teen pop",
+      9
+     ],
+     [
+      "american",
+      8
+     ],
+     [
+      "dance-pop",
+      7
+     ],
+     [
+      "electropop",
+      5
+     ],
+     [
+      "2000s",
+      4
+     ],
+     [
+      "electro house",
+      4
+     ],
+     [
+      "y2k",
+      3
+     ],
+     [
+      "contemporary r&b",
+      1
+     ],
+     [
+      "dance",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Britney Spears",
+   "opgehaald": "2026-12-12"
+  },
+  "bronski beat": {
+   "mb": {
+    "begin": "1983",
+    "begin_gebied": {
+     "id": "61941444-5a83-43e2-ba48-4db7438e0f26",
+     "iso": null,
+     "naam": "Brixton"
+    },
+    "eind": "2018",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "synth-pop",
+      5
+     ],
+     [
+      "dance-pop",
+      1
+     ],
+     [
+      "electronic",
+      1
+     ],
+     [
+      "hi-nrg",
+      1
+     ],
+     [
+      "jazz pop",
+      1
+     ],
+     [
+      "sophisti-pop",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "318bb99e-d943-4e12-91e2-4fbfd8cd8344",
+      "naam": "Steve Bronski",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "09bc57df-6fc7-40f7-b7e6-2261481f801e",
+      "naam": "Jimmy Somerville",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "91a2f70a-deec-4d48-bb3b-1186e14e067b",
+      "naam": "Sordid Soundz",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "680601e5-2fc8-4f73-9fdf-fc6be6e0fc12",
+      "naam": "Larry Steinbachek",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "088b47a7-3d9b-449a-9635-238f35ae81c8",
+      "naam": "John Foster",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "27acebf2-5440-42a7-9db6-19ad2c9dea38",
+    "naam": "Bronski Beat",
+    "sorteernaam": "Bronski Beat",
+    "tags": [
+     [
+      "synth-pop",
+      5
+     ],
+     [
+      "british",
+      1
+     ],
+     [
+      "dance-pop",
+      1
+     ],
+     [
+      "electronic",
+      1
+     ],
+     [
+      "hi-nrg",
+      1
+     ],
+     [
+      "jazz pop",
+      1
+     ],
+     [
+      "sophisti-pop",
+      1
+     ],
+     [
+      "synthpop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bronski Beat",
+   "opgehaald": "2026-12-12"
+  },
+  "brooke fraser": {
+   "mb": {
+    "begin": "1983-12-15",
+    "begin_gebied": {
+     "id": "e6e36a58-3344-4d84-a9ab-d001e5a02330",
+     "iso": null,
+     "naam": "Wellington"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+     "iso": "NZ",
+     "naam": "New Zealand"
+    },
+    "genres": [
+     [
+      "indie pop",
+      1
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "singer-songwriter",
+      1
+     ]
+    ],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "NZ",
+    "leden": [],
+    "mbid": "56ccd34b-6167-441f-9a8b-dce55c419022",
+    "naam": "Brooke Fraser",
+    "sorteernaam": "Fraser, Brooke",
+    "tags": [
+     [
+      "_edit",
+      1
+     ],
+     [
+      "christian",
+      1
+     ],
+     [
+      "indie pop",
+      1
+     ],
+     [
+      "new zealand",
+      1
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "singer-songwriter",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Brooke Fraser",
+   "opgehaald": "2026-12-12"
+  },
+  "brotherhood of man": {
+   "mb": {
+    "begin": "1969",
+    "begin_gebied": {
+     "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+     "iso": null,
+     "naam": "London"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "pop",
+      2
+     ],
+     [
+      "disco",
+      1
+     ],
+     [
+      "europop",
+      1
+     ],
+     [
+      "soul",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1973",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "770631ce-f274-43e5-8950-62cc0ff4e03a",
+      "naam": "Nicky Stevens",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1973",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "86054518-cf41-4490-9098-e9be70afbdda",
+      "naam": "Sandra Stevens",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e0dfcd2b-231f-4772-b4ea-4f0d6adcaee0",
+      "naam": "Sue Glover",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "22237882-9ca6-4520-b508-d18c0001baa1",
+      "naam": "John Goodison",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9e0aeaf5-f2f0-4eaf-a257-b8d33b8987b0",
+      "naam": "Roger Greenaway",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d9bca3e1-e34b-4080-8f33-5ca0f72390ef",
+      "naam": "Lee Sheriden",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "fb89257d-cb23-48f9-9306-305795194b49",
+      "naam": "Barry Upton",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "090d91b6-0a63-4db0-8e3c-6b3d5e8abab2",
+      "naam": "Tony Burrows",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "e591d8ae-7e6c-4624-91e4-2090bd1794ae",
+      "naam": "Martin Lee",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "16dc324a-12e3-4da1-9faf-6702d84de88a",
+      "naam": "Sunny",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "d9581fbb-e1d1-4353-b2b8-033ddaf4f40c",
+    "naam": "Brotherhood of Man",
+    "sorteernaam": "Brotherhood of Man",
+    "tags": [
+     [
+      "british",
+      2
+     ],
+     [
+      "pop",
+      2
+     ],
+     [
+      "british pop",
+      1
+     ],
+     [
+      "classic pop and rock",
+      1
+     ],
+     [
+      "disco",
+      1
+     ],
+     [
+      "english",
+      1
+     ],
+     [
+      "europop",
+      1
+     ],
+     [
+      "eurovision",
+      1
+     ],
+     [
+      "soul",
+      1
+     ],
+     [
+      "uk",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Brotherhood Of Man",
+   "opgehaald": "2026-12-12"
+  },
+  "bruce hornsby & range": {
+   "mb": {
+    "begin": "1984",
+    "begin_gebied": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "iso": null,
+     "naam": "Los Angeles"
+    },
+    "eind": "1991",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "rock",
+      1
+     ],
+     [
+      "soft rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e60dbba7-6f55-429a-bd22-5e9c6a87ae70",
+      "naam": "Bruce Hornsby",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9059a286-a584-4440-a9bb-a48517836c0e",
+      "naam": "David Mansfield",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "b548040e-b631-4bdd-ab75-045293e448b7",
+    "naam": "Bruce Hornsby & the Range",
+    "sorteernaam": "Hornsby, Bruce & the Range",
+    "tags": [
+     [
+      "rock",
+      1
+     ],
+     [
+      "soft rock",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bruce Hornsby & The Range",
+   "opgehaald": "2026-12-12"
+  },
+  "bruce springsteen": {
+   "mb": {
+    "begin": "1949-09-23",
+    "begin_gebied": {
+     "id": "bb0af2e9-6ae0-4c4f-b729-c8d6444d6380",
+     "iso": null,
+     "naam": "Long Branch"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "rock",
+      19
+     ],
+     [
+      "heartland rock",
+      14
+     ],
+     [
+      "americana",
+      9
+     ],
+     [
+      "singer-songwriter",
+      8
+     ],
+     [
+      "pop rock",
+      5
+     ],
+     [
+      "folk",
+      4
+     ],
+     [
+      "aor",
+      3
+     ],
+     [
+      "contemporary folk",
+      3
+     ],
+     [
+      "rock and roll",
+      3
+     ],
+     [
+      "alternative folk",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "lead vocals"
+      ],
+      "begin": "1964-12",
+      "eind": "1965-06",
+      "gestopt": true,
+      "mbid": "3072c9d3-3787-407c-ae2f-69e7f9846b49",
+      "naam": "The Rogues",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "electric guitar"
+      ],
+      "begin": "1964-12",
+      "eind": "1965-06",
+      "gestopt": true,
+      "mbid": "3072c9d3-3787-407c-ae2f-69e7f9846b49",
+      "naam": "The Rogues",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1965",
+      "eind": "1968-08",
+      "gestopt": true,
+      "mbid": "3d6009da-fb0d-4b63-8bde-47cde79dd7f5",
+      "naam": "The Castiles",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1968-08",
+      "eind": "1969-02",
+      "gestopt": true,
+      "mbid": "4f29fd17-613e-46f3-94e9-f8f508033ab0",
+      "naam": "Earth",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1969-02",
+      "eind": "1969-11",
+      "gestopt": true,
+      "mbid": "ad746c78-1a82-4dfc-879c-f9d2bd9247ce",
+      "naam": "Child",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "electric guitar",
+       "lead vocals"
+      ],
+      "begin": "1969-11",
+      "eind": "1971-01",
+      "gestopt": true,
+      "mbid": "cd9053ff-7870-4c7e-a03c-d7aa8f6fa9f3",
+      "naam": "Steel Mill",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1971-02",
+      "eind": "1971-03-27",
+      "gestopt": true,
+      "mbid": "5c306f04-9a50-472a-93a6-8f9a7bc2ab14",
+      "naam": "The Friendly Enemies",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1971-03-01",
+      "eind": "1971-05-15",
+      "gestopt": true,
+      "mbid": "da00dbea-fd87-4096-bd5f-ef0fefb1124f",
+      "naam": "Dr. Zoom & The Sonic Boom",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1971-05-15",
+      "eind": "1971-07-04",
+      "gestopt": true,
+      "mbid": "178406b3-e1a1-463b-aa3a-b6494c48ab74",
+      "naam": "The Sundance Blues Band",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1971-07",
+      "eind": "1972-04",
+      "gestopt": true,
+      "mbid": "1607e961-c4a7-4602-ac22-d0d87833eee3",
+      "naam": "The Bruce Springsteen Band",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": "1971",
+      "eind": "1971",
+      "gestopt": true,
+      "mbid": "7c991cc9-dcc4-4528-9b19-8de45e4778a3",
+      "naam": "The Red Hot Mammas",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "electric guitar"
+      ],
+      "begin": "1986",
+      "eind": "1986",
+      "gestopt": true,
+      "mbid": "f6b0c061-07f3-4387-9eee-af0314e7bef1",
+      "naam": "Jersey Artists for Mankind",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "harmonica",
+       "lead vocals"
+      ],
+      "begin": "1992",
+      "eind": "1993",
+      "gestopt": true,
+      "mbid": "7bef92eb-f2b1-4790-935a-6e411eff406e",
+      "naam": "The 1992–93 World Tour Band",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "ed87203c-a57f-40a1-a24e-ba1af54bb546",
+      "naam": "Roy Orbison and Friends",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "6d1c3698-6ef2-4f67-b626-fa16e2c69c8e",
+      "naam": "Mark Knopfler’s Guitar Heroes",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "520c2e3f-6ad0-492a-ac4e-7eecd8695e3b",
+      "naam": "The Asbury Park All‐Star Revue",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "70248960-cb53-4ea4-943a-edb18f7d336f",
+    "naam": "Bruce Springsteen",
+    "sorteernaam": "Springsteen, Bruce",
+    "tags": [
+     [
+      "rock",
+      19
+     ],
+     [
+      "heartland rock",
+      14
+     ],
+     [
+      "americana",
+      9
+     ],
+     [
+      "singer-songwriter",
+      8
+     ],
+     [
+      "pop rock",
+      5
+     ],
+     [
+      "american",
+      4
+     ],
+     [
+      "folk",
+      4
+     ],
+     [
+      "aor",
+      3
+     ],
+     [
+      "contemporary folk",
+      3
+     ],
+     [
+      "rock and roll",
+      3
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bruce Springsteen",
+   "opgehaald": "2026-12-12"
+  },
+  "bruno mars": {
+   "mb": {
+    "begin": "1985-10-08",
+    "begin_gebied": {
+     "id": "a1411661-be21-4290-8dc1-50f3d8e3ea67",
+     "iso": null,
+     "naam": "Honolulu"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "pop",
+      14
+     ],
+     [
+      "funk",
+      6
+     ],
+     [
+      "r&b",
+      5
+     ],
+     [
+      "contemporary r&b",
+      2
+     ],
+     [
+      "hip hop",
+      2
+     ],
+     [
+      "new jack swing",
+      1
+     ],
+     [
+      "new wave",
+      1
+     ],
+     [
+      "reggae",
+      1
+     ],
+     [
+      "rock",
+      1
+     ],
+     [
+      "soul",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "guitar",
+       "principal"
+      ],
+      "begin": "2010",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9c3fd325-3559-4449-9cc3-e5e6a2013c6d",
+      "naam": "The Hooligans",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "lead vocals",
+       "principal"
+      ],
+      "begin": "2010",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9c3fd325-3559-4449-9cc3-e5e6a2013c6d",
+      "naam": "The Hooligans",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": "2021",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "0fc78799-38c2-4ee1-8c0f-0b8f7009b7ba",
+      "naam": "Silk Sonic",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "19339b6e-c87b-4fa8-b19a-042a74efa127",
+      "naam": "The Smeezingtons",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f20b31b1-2eba-478c-a229-55291791c7ca",
+      "naam": "Shampoo Press & Curl",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "afb680f2-b6eb-4cd7-a70b-a63b25c763d5",
+    "naam": "Bruno Mars",
+    "sorteernaam": "Mars, Bruno",
+    "tags": [
+     [
+      "pop",
+      14
+     ],
+     [
+      "funk",
+      6
+     ],
+     [
+      "r&b",
+      5
+     ],
+     [
+      "contemporary r&b",
+      2
+     ],
+     [
+      "hip hop",
+      2
+     ],
+     [
+      "2010s",
+      1
+     ],
+     [
+      "contemporary pop/rock",
+      1
+     ],
+     [
+      "music for soccer moms",
+      1
+     ],
+     [
+      "new jack swing",
+      1
+     ],
+     [
+      "new wave",
+      1
+     ]
+    ],
+    "toelichting": "US singer",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bruno Mars",
+   "opgehaald": "2026-12-12"
+  },
+  "bryan adams": {
+   "mb": {
+    "begin": "1959-11-05",
+    "begin_gebied": {
+     "id": "856cef35-bde5-403d-88ed-ef179c158d5f",
+     "iso": null,
+     "naam": "Kingston"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+     "iso": "CA",
+     "naam": "Canada"
+    },
+    "genres": [
+     [
+      "rock",
+      6
+     ],
+     [
+      "soft rock",
+      6
+     ],
+     [
+      "pop rock",
+      3
+     ],
+     [
+      "aor",
+      2
+     ],
+     [
+      "hard rock",
+      2
+     ],
+     [
+      "power pop",
+      2
+     ],
+     [
+      "classic rock",
+      1
+     ],
+     [
+      "heartland rock",
+      1
+     ],
+     [
+      "new wave",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "CA",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1976",
+      "eind": "1978",
+      "gestopt": true,
+      "mbid": "b0179481-ed92-4839-adc4-997eb7010985",
+      "naam": "Sweeney Todd",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "135c9ef1-683f-463e-a0ec-d9c2cd52afe1",
+      "naam": "ArtistsCAN",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "de59d469-2401-4960-9c0e-a5aea28a42ec",
+      "naam": "The Pointless Brothers",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e294f3a7-592c-4a92-aa60-4a64aed1d533",
+      "naam": "The Tuck Back Twins",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a2dfd381-7ec6-4fa9-b5a1-ad732c7477e0",
+      "naam": "The Conspirators",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "7dfb837e-ca75-4b85-8933-a0421028cf7d",
+      "naam": "Bryan Adams's Band",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "4dbf5678-7a31-406a-abbe-232f8ac2cd63",
+    "naam": "Bryan Adams",
+    "sorteernaam": "Adams, Bryan",
+    "tags": [
+     [
+      "rock",
+      6
+     ],
+     [
+      "soft rock",
+      6
+     ],
+     [
+      "canadian",
+      4
+     ],
+     [
+      "pop rock",
+      3
+     ],
+     [
+      "2008 universal fire victim",
+      2
+     ],
+     [
+      "aor",
+      2
+     ],
+     [
+      "hard rock",
+      2
+     ],
+     [
+      "power pop",
+      2
+     ],
+     [
+      "classic rock",
+      1
+     ],
+     [
+      "heartland rock",
+      1
+     ]
+    ],
+    "toelichting": "Canadian singer/songwriter",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bryan Adams",
+   "opgehaald": "2026-12-12"
+  },
+  "bryan ferry": {
+   "mb": {
+    "begin": "1945-09-26",
+    "begin_gebied": {
+     "id": "39558a32-af09-4c02-9315-d36032a16a01",
+     "iso": null,
+     "naam": "Washington"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "art rock",
+      3
+     ],
+     [
+      "glam rock",
+      2
+     ],
+     [
+      "rock",
+      2
+     ],
+     [
+      "art pop",
+      1
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "singer-songwriter",
+      1
+     ],
+     [
+      "sophisti-pop",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1971",
+      "eind": "1983",
+      "gestopt": true,
+      "mbid": "331ce348-1b08-40b9-8ed7-0763b92bd003",
+      "naam": "Roxy Music",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": "2001",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "331ce348-1b08-40b9-8ed7-0763b92bd003",
+      "naam": "Roxy Music",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e23ffdfa-704e-4bb5-91ef-e6a88f6b2326",
+      "naam": "The Bryan Ferry Orchestra",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "4ef7a9e2-2cf5-483a-8616-ef7791a98026",
+    "naam": "Bryan Ferry",
+    "sorteernaam": "Ferry, Bryan",
+    "tags": [
+     [
+      "art rock",
+      3
+     ],
+     [
+      "glam rock",
+      2
+     ],
+     [
+      "rock",
+      2
+     ],
+     [
+      "art pop",
+      1
+     ],
+     [
+      "british",
+      1
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "singer-songwriter",
+      1
+     ],
+     [
+      "sophisti-pop",
+      1
+     ],
+     [
+      "standards",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Bryan Ferry",
+   "opgehaald": "2026-12-12"
+  },
+  "bucks fizz": {
+   "mb": {
+    "begin": "1981",
+    "begin_gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "pop",
+      4
+     ],
+     [
+      "europop",
+      3
+     ],
+     [
+      "britpop",
+      2
+     ],
+     [
+      "bubblegum pop",
+      1
+     ],
+     [
+      "sunshine pop",
+      1
+     ],
+     [
+      "teen pop",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1980",
+      "eind": "1993",
+      "gestopt": true,
+      "mbid": "4c1e4bff-7e3d-4610-8de4-d6c4dc0a7086",
+      "naam": "Cheryl Baker",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1984",
+      "eind": "1989",
+      "gestopt": true,
+      "mbid": "bd764b49-4073-4c3f-97a5-6ab77ee4e56f",
+      "naam": "Shelley Preston",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "1984",
+      "gestopt": true,
+      "mbid": "1c17c8a8-c4ce-4e9b-b8bd-378391cc4846",
+      "naam": "Jay Aston",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": "1996",
+      "gestopt": true,
+      "mbid": "bdc11b38-44de-4828-8157-5012473d2194",
+      "naam": "Mike Nolan",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a8ba3f44-47d0-4d5a-ad48-1438858cd647",
+      "naam": "Bobby G",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "81b9c72d-8d46-446b-a420-ba618d89636e",
+    "naam": "Bucks Fizz",
+    "sorteernaam": "Bucks Fizz",
+    "tags": [
+     [
+      "pop",
+      4
+     ],
+     [
+      "europop",
+      3
+     ],
+     [
+      "british",
+      2
+     ],
+     [
+      "britpop",
+      2
+     ],
+     [
+      "eurovision",
+      2
+     ],
+     [
+      "bubblegum pop",
+      1
+     ],
+     [
+      "dance and electronica",
+      1
+     ],
+     [
+      "english",
+      1
+     ],
+     [
+      "sunshine pop",
+      1
+     ],
+     [
+      "teen pop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bucks Fizz",
+   "opgehaald": "2026-12-12"
+  },
+  "buckshot lefonque": {
+   "mb": {
+    "begin": null,
+    "begin_gebied": null,
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "jazz",
+      3
+     ],
+     [
+      "hip hop",
+      2
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "260fed04-8ffd-46e5-9787-51d68e31edcf",
+      "naam": "DJ Apollo",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f6d2dde3-18bb-426a-b0b3-a980042c8641",
+      "naam": "David Barry",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a54a9861-c143-457c-a9f5-4e965871853f",
+      "naam": "Rocky Bryant",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "66d39f9c-c453-4a32-8d93-542f09943c86",
+      "naam": "Carl Burnett",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "2be2cd01-8501-4769-952e-3cec14cfb74c",
+      "naam": "Joey Calderazzo",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "04ec3b18-63f3-481c-b820-f1f21775e805",
+      "naam": "Mino Cinelu",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "23e37f53-d40d-47c4-b247-d60727c25532",
+      "naam": "Kevin Eubanks",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "cb35da0b-5ff0-45e2-84ae-e8f545acee29",
+      "naam": "Matt Finders",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "1693eaf1-6f58-4688-8443-d1793e542d75",
+      "naam": "Rob Hunter",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "11de5a64-f358-4622-94aa-60716f86b174",
+      "naam": "Robert Hurst",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a1087372-b900-456b-b346-1fc5f4c960fa",
+      "naam": "Kenny Kirkland",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a1ef6bc8-2644-4b6d-aa21-27b630acf751",
+      "naam": "Nils Lofgren",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "fd9cdeb8-5436-46a7-8e17-4ee900219246",
+      "naam": "Branford Marsalis",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d745400c-705b-4776-84ac-f23fc923104f",
+      "naam": "Delfeayo Marsalis",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "4c13d996-c6b3-4c27-9423-ef9345f2d410",
+      "naam": "Frank McComb",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8a6f77a2-936a-4109-90a6-bf2c91e2d552",
+      "naam": "Greg Phillinganes",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "084e06f5-3c82-4b71-bd94-dd69e7bd515e",
+      "naam": "DJ Premier",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "46b4d34d-56b7-4d2e-9bf2-829cc763bfd6",
+      "naam": "Vicki Randle",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "6906dde7-456d-4008-9f13-ca9db741d610",
+      "naam": "Uptown",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b112388f-2175-4a6a-8906-01c2cc511e64",
+      "naam": "Reginald Veal",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d1f941ab-04e4-491d-ae27-71bbb076f5d5",
+      "naam": "Jeffrey “Tain” Watts",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "c1085917-1048-4f49-91d8-f7f7625e3545",
+    "naam": "Buckshot LeFonque",
+    "sorteernaam": "Buckshot LeFonque",
+    "tags": [
+     [
+      "jazz",
+      3
+     ],
+     [
+      "hip hop",
+      2
+     ]
+    ],
+    "toelichting": "fusion jazz musical project of Branford Marsalis",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Buckshot Lefonque",
+   "opgehaald": "2026-12-12"
+  },
+  "buddy holly": {
+   "mb": {
+    "begin": "1936-09-07",
+    "begin_gebied": {
+     "id": "b56bd92d-9945-4828-a964-ccb932649633",
+     "iso": null,
+     "naam": "Lubbock"
+    },
+    "eind": "1959-02-03",
+    "eind_gebied": {
+     "id": "67cb1964-484f-48f7-a406-df849afd1323",
+     "iso": null,
+     "naam": "Grant Township"
+    },
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "rock",
+      5
+     ],
+     [
+      "rock and roll",
+      4
+     ],
+     [
+      "rockabilly",
+      3
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": true,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1957-02",
+      "eind": "1959-02-03",
+      "gestopt": true,
+      "mbid": "de9a19b3-531b-4df3-ae90-4763fe282946",
+      "naam": "The Crickets",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "d352f5dd-3023-4565-a7bb-52396bf8821d",
+    "naam": "Buddy Holly",
+    "sorteernaam": "Holly, Buddy",
+    "tags": [
+     [
+      "rock",
+      5
+     ],
+     [
+      "rock and roll",
+      4
+     ],
+     [
+      "rockabilly",
+      3
+     ],
+     [
+      "2008 universal fire victim",
+      1
+     ],
+     [
+      "death by plane crash",
+      1
+     ],
+     [
+      "pop",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ],
+     [
+      "server name",
+      1
+     ]
+    ],
+    "toelichting": "1950s rock & roll singer‐songwriter",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Buddy Holly",
+   "opgehaald": "2026-12-12"
+  },
+  "buena vista social club": {
+   "mb": {
+    "begin": "1996",
+    "begin_gebied": {
+     "id": "e7cd5e49-0108-4f0b-b94e-7266a0a773f5",
+     "iso": null,
+     "naam": "La Habana"
+    },
+    "eind": "2015",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "b06c4e86-97f7-3419-84a9-a23c60ea0b22",
+     "iso": "CU",
+     "naam": "Cuba"
+    },
+    "genres": [
+     [
+      "afro-cuban jazz",
+      5
+     ],
+     [
+      "son cubano",
+      5
+     ],
+     [
+      "jazz",
+      3
+     ],
+     [
+      "bolero son",
+      2
+     ],
+     [
+      "folk",
+      2
+     ],
+     [
+      "latin",
+      2
+     ],
+     [
+      "pilón",
+      2
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "CU",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "2eeccea9-efda-4b12-b939-0edf34de8922",
+      "naam": "Barbarito Torres",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "4b062412-8c5a-43cd-9769-11d0019b05a1",
+      "naam": "Luis Barzaga",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8481b31d-6d23-476f-bec3-c22c5d11761b",
+      "naam": "Joachim Cooder",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a4e2650b-938b-4b72-95bc-6e229cd34601",
+      "naam": "Ry Cooder",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a61930ae-dfe3-4574-bc5b-b0fa8d8efb62",
+      "naam": "Ibrahim Ferrer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "07b3a182-5799-4dee-859a-791d2ca766cd",
+      "naam": "Luis Frank",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "861dbed8-5662-4778-9eca-3abb2245710e",
+      "naam": "Rubén González",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "0094b33e-b865-40fd-8913-ba6d66752fa6",
+      "naam": "Orlando “Cachaíto” López",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "1de8629a-9dd3-444c-86a0-9f9bd8c02218",
+      "naam": "Eliades Ochoa",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d2e06763-1035-4b1a-82c7-b7c08e06ba48",
+      "naam": "Omara Portuondo",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "6299f8bd-6bb9-4020-a1df-3a30a93fce9b",
+      "naam": "Salvador Repilado",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8b8ab7a4-add8-4353-a586-e1086e521af8",
+      "naam": "Compay Segundo",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d4861831-debc-4287-862d-658668aa1876",
+      "naam": "Benito Suárez",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "595e2514-9ebb-4bd0-9b87-68809a45c861",
+      "naam": "Lázaro Villa",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "2a85ecff-41e9-4be1-aca6-c87054a4c334",
+    "naam": "Buena Vista Social Club",
+    "sorteernaam": "Buena Vista Social Club",
+    "tags": [
+     [
+      "afro-cuban jazz",
+      5
+     ],
+     [
+      "son cubano",
+      5
+     ],
+     [
+      "jazz",
+      3
+     ],
+     [
+      "bolero son",
+      2
+     ],
+     [
+      "folk",
+      2
+     ],
+     [
+      "latin",
+      2
+     ],
+     [
+      "pilón",
+      2
+     ],
+     [
+      "rock and indie",
+      2
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Buena Vista Social Club",
+   "opgehaald": "2026-12-12"
+  },
+  "buffalo springfield": {
+   "mb": {
+    "begin": "1966",
+    "begin_gebied": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "iso": null,
+     "naam": "Los Angeles"
+    },
+    "eind": "1968",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "folk rock",
+      6
+     ],
+     [
+      "rock",
+      5
+     ],
+     [
+      "country rock",
+      4
+     ],
+     [
+      "psychedelic rock",
+      3
+     ],
+     [
+      "psychedelic folk",
+      2
+     ],
+     [
+      "baroque pop",
+      1
+     ],
+     [
+      "folk pop",
+      1
+     ],
+     [
+      "hard rock",
+      1
+     ],
+     [
+      "pop rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": "1966",
+      "eind": "1968-05",
+      "gestopt": true,
+      "mbid": "75167b8b-44e4-407b-9d35-effe87b223cf",
+      "naam": "Neil Young",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e90f9815-221d-4e10-8675-e75c07988113",
+      "naam": "David Crosby",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b109cae4-cd02-4a69-9a45-809bb330f5e6",
+      "naam": "Richie Furay",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "92910f9f-241a-4430-85fb-a78ef97b9161",
+      "naam": "Doug Hastings",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d1724504-5e93-45ec-8fbf-5394d8c2824c",
+      "naam": "Dewey Martin",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a04d3ca8-78e2-4f71-825c-c5c1e9d8b77b",
+      "naam": "Jim Messina",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8320161b-a8aa-4b40-9e6d-72700c2d31b5",
+      "naam": "Bruce Palmer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "5642774a-72c0-4099-8da4-7c1ab36378a8",
+      "naam": "Stephen Stills",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "2d8be7cc-46f4-4830-b22f-d6af7e7771f2",
+      "naam": "Joe Vitale",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "13bb4c10-141d-4765-b470-103b63d06ce6",
+      "naam": "Bob Jones",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "22dc19af-d085-4c9b-adfb-22ec256251f1",
+    "naam": "Buffalo Springfield",
+    "sorteernaam": "Buffalo Springfield",
+    "tags": [
+     [
+      "folk rock",
+      6
+     ],
+     [
+      "rock",
+      5
+     ],
+     [
+      "country rock",
+      4
+     ],
+     [
+      "psychedelic rock",
+      3
+     ],
+     [
+      "psychedelic folk",
+      2
+     ],
+     [
+      "american",
+      1
+     ],
+     [
+      "baroque pop",
+      1
+     ],
+     [
+      "classic pop and rock",
+      1
+     ],
+     [
+      "folk pop",
+      1
+     ],
+     [
+      "hard rock",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Buffalo Springfield",
+   "opgehaald": "2026-12-12"
+  },
+  "buffoons": {
+   "mb": {
+    "begin": "1966",
+    "begin_gebied": {
+     "id": "1240a736-eef8-4607-9a34-10a39d0a26bb",
+     "iso": null,
+     "naam": "Overijssel"
+    },
+    "eind": "1979",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "6cb59315-86a8-48af-9318-30756a3257e9",
+      "naam": "Maarten Assink",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d8b02b1f-12e7-44bf-8b65-5bb5f240aacb",
+      "naam": "Don Biesbroek",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b6da6514-b003-4075-bff1-7fe8abb18729",
+      "naam": "Henk Bruinewoud",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "0cdfcacc-2f59-4110-8736-e0f4f1482425",
+      "naam": "Hilco ter Heide",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "46f567d6-9c7d-445f-b420-ee013984fc35",
+      "naam": "Skip van Rooy",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "676497d8-ab79-4801-86cb-98bf2694956c",
+      "naam": "Ely van Tongeren",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "23e27d93-acb2-4016-9168-aeda041453e6",
+      "naam": "Gerard van Tongeren",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "b1c16559-2557-4cf9-8d87-8cbacfd00bf0",
+    "naam": "The Buffoons",
+    "sorteernaam": "Buffoons, The",
+    "tags": [],
+    "toelichting": "Dutch 1960/70s band",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Buffoons",
+   "opgehaald": "2026-12-12"
+  },
+  "buggles": {
+   "mb": {
+    "begin": "1977",
+    "begin_gebied": {
+     "id": "36eeafda-c557-483e-a7fd-7842c9a892e3",
+     "iso": null,
+     "naam": "Wimbledon"
+    },
+    "eind": "1981",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "synth-pop",
+      3
+     ],
+     [
+      "art pop",
+      2
+     ],
+     [
+      "new wave",
+      2
+     ],
+     [
+      "progressive pop",
+      2
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d04001e7-1d67-45a3-9da7-b7c6018e6c65",
+      "naam": "Geoff Downes",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "b81c06a5-341f-4d04-a72e-7738030f792b",
+      "naam": "Trevor Horn",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "20278bbd-271a-4a1c-b6fd-43a13d43203d",
+    "naam": "The Buggles",
+    "sorteernaam": "Buggles, The",
+    "tags": [
+     [
+      "synth-pop",
+      3
+     ],
+     [
+      "art pop",
+      2
+     ],
+     [
+      "new wave",
+      2
+     ],
+     [
+      "progressive pop",
+      2
+     ],
+     [
+      "british",
+      1
+     ],
+     [
+      "new pop",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Buggles",
+   "opgehaald": "2026-12-12"
+  },
+  "buoys": {
+   "mb": {
+    "begin": null,
+    "begin_gebied": {
+     "id": "75d8fdcf-03e9-43d9-9399-131b8e118b0b",
+     "iso": null,
+     "naam": "Pennsylvania"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "pop rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "982a5cd3-d64a-428f-9eca-c5b1847ef72f",
+      "naam": "Jerry G. Hludzik",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "06634002-c15b-424a-a564-9e164314a6ac",
+      "naam": "Carl Siracuse",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": true,
+      "mbid": "10a1dc26-22c3-48f2-bf78-c1c81a775635",
+      "naam": "Bill Kelly",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "dd1d5e59-5ea9-4e48-a49a-1823fa19906b",
+    "naam": "The Buoys",
+    "sorteernaam": "Buoys, The",
+    "tags": [
+     [
+      "pop rock",
+      1
+     ]
+    ],
+    "toelichting": "1970's progressive rock band",
+    "type": "Group"
+   },
+   "methode": "opname",
+   "naam": "Buoys",
+   "opgehaald": "2026-12-12"
+  },
+  "bush": {
+   "mb": {
+    "begin": "1992",
+    "begin_gebied": {
+     "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+     "iso": null,
+     "naam": "London"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "alternative rock",
+      6
+     ],
+     [
+      "grunge",
+      5
+     ],
+     [
+      "post-grunge",
+      4
+     ],
+     [
+      "rock",
+      2
+     ],
+     [
+      "hard rock",
+      1
+     ],
+     [
+      "noise rock",
+      1
+     ],
+     [
+      "post-hardcore",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [
+       "electric bass guitar",
+       "original"
+      ],
+      "begin": "1992",
+      "eind": "2002",
+      "gestopt": true,
+      "mbid": "434af527-fa89-4706-8a60-c79bdce70eb5",
+      "naam": "Dave Parsons",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "background vocals",
+       "electric guitar",
+       "original"
+      ],
+      "begin": "1992",
+      "eind": "2002",
+      "gestopt": true,
+      "mbid": "96a0d497-3e6f-415b-b760-2de4abaa03a8",
+      "naam": "Nigel Pulsford",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric guitar",
+       "lead vocals",
+       "original"
+      ],
+      "begin": "1992",
+      "eind": "2002",
+      "gestopt": true,
+      "mbid": "d530dad4-81e5-4874-808a-d708039289fb",
+      "naam": "Gavin Rossdale",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "1993",
+      "eind": "2002",
+      "gestopt": true,
+      "mbid": "6c39a1a7-24ab-4b82-aa21-cd3f7d67cb7a",
+      "naam": "Robin Goodridge",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "2002",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "80f36457-d56f-4444-a750-cc52bfb77f00",
+      "naam": "Chris Traynor",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "background vocals"
+      ],
+      "begin": "2010",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "1af702cb-6051-4561-94b4-4611dac6f53c",
+      "naam": "Corey Britz",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric bass guitar"
+      ],
+      "begin": "2010",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "1af702cb-6051-4561-94b4-4611dac6f53c",
+      "naam": "Corey Britz",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "lead vocals",
+       "original"
+      ],
+      "begin": "2010",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d530dad4-81e5-4874-808a-d708039289fb",
+      "naam": "Gavin Rossdale",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "electric guitar",
+       "original"
+      ],
+      "begin": "2010",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d530dad4-81e5-4874-808a-d708039289fb",
+      "naam": "Gavin Rossdale",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "c2118931-891e-43a6-95a9-87d7eb3dfed1",
+      "naam": "Sacha Puttnam",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional",
+       "keyboard"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f34bc259-a69a-4f29-a835-9cf0cf900347",
+      "naam": "Joshy Soul",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "93ccd76c-3790-4435-a8bf-02bc26294b93",
+    "naam": "Bush",
+    "sorteernaam": "Bush",
+    "tags": [
+     [
+      "alternative rock",
+      6
+     ],
+     [
+      "grunge",
+      5
+     ],
+     [
+      "post-grunge",
+      4
+     ],
+     [
+      "british",
+      2
+     ],
+     [
+      "rock",
+      2
+     ],
+     [
+      "90's alternative",
+      1
+     ],
+     [
+      "english",
+      1
+     ],
+     [
+      "hard rock",
+      1
+     ],
+     [
+      "noise rock",
+      1
+     ],
+     [
+      "post-hardcore",
+      1
+     ]
+    ],
+    "toelichting": "English rock band",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Bush",
+   "opgehaald": "2026-12-12"
+  },
+  "byrds": {
+   "mb": {
+    "begin": "1964",
+    "begin_gebied": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "iso": null,
+     "naam": "Los Angeles"
+    },
+    "eind": "1973",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "folk rock",
+      8
+     ],
+     [
+      "country rock",
+      6
+     ],
+     [
+      "psychedelic rock",
+      6
+     ],
+     [
+      "rock",
+      5
+     ],
+     [
+      "jangle pop",
+      2
+     ],
+     [
+      "pop",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "psychedelic pop",
+      2
+     ],
+     [
+      "raga rock",
+      2
+     ],
+     [
+      "classic rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1964",
+      "eind": "1967",
+      "gestopt": true,
+      "mbid": "e90f9815-221d-4e10-8675-e75c07988113",
+      "naam": "David Crosby",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1964",
+      "eind": "1968",
+      "gestopt": true,
+      "mbid": "8b73ef32-b2b4-4730-b35f-6722944ceb03",
+      "naam": "Michael Clarke",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1965",
+      "eind": "1968-09",
+      "gestopt": true,
+      "mbid": "068e411c-fa59-49b6-b3cb-6cd090812dcc",
+      "naam": "Chris Hillman",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1967-12",
+      "eind": "1968-06",
+      "gestopt": true,
+      "mbid": "cbc83fb1-2c23-4ad1-9187-594b30da3f21",
+      "naam": "Gram Parsons",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1968",
+      "eind": "1968",
+      "gestopt": true,
+      "mbid": "ed7f4681-f803-4365-8e84-ed5329546469",
+      "naam": "Kevin Kelley",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1968",
+      "eind": "1969",
+      "gestopt": true,
+      "mbid": "d84954fe-164a-477a-aed0-9e9606d341f4",
+      "naam": "John York",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1968",
+      "eind": "1972",
+      "gestopt": true,
+      "mbid": "7b9660a2-f338-41c3-b805-b80cfb914cdd",
+      "naam": "Gene Parsons",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1968",
+      "eind": "1973",
+      "gestopt": true,
+      "mbid": "88970b96-d093-4ab8-b194-c91479b4387e",
+      "naam": "Clarence White",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1972",
+      "eind": "1973",
+      "gestopt": true,
+      "mbid": "f813b17f-6f17-4e89-aea7-b7cfc6585bd1",
+      "naam": "Skip Battin",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "2b6f3780-6fb6-42c2-95bb-5e080772e38c",
+      "naam": "Gene Clark",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "abe4416d-616c-4e61-a3be-62ac6d1bdc4e",
+      "naam": "John Guerin",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "6ec7336b-a56a-4b5d-bcec-575d2b8ed4e1",
+      "naam": "Roger McGuinn",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "2819834e-4e08-47b0-a2c4-b7672318e8f0",
+    "naam": "The Byrds",
+    "sorteernaam": "Byrds, The",
+    "tags": [
+     [
+      "folk rock",
+      8
+     ],
+     [
+      "country rock",
+      6
+     ],
+     [
+      "psychedelic rock",
+      6
+     ],
+     [
+      "rock",
+      5
+     ],
+     [
+      "jangle pop",
+      2
+     ],
+     [
+      "pop",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "psychedelia",
+      2
+     ],
+     [
+      "psychedelic pop",
+      2
+     ],
+     [
+      "raga rock",
+      2
+     ]
+    ],
+    "toelichting": "American rock band",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "The Byrds",
+   "opgehaald": "2026-12-12"
+  },
+  "byron lee": {
+   "mb": {
+    "begin": "1935-06-27",
+    "begin_gebied": {
+     "id": "3fcf0d89-dba8-4270-adaa-3c37a5d68b29",
+     "iso": null,
+     "naam": "Christiana"
+    },
+    "eind": "2008-11-04",
+    "eind_gebied": {
+     "id": "23e0d135-9fe7-48cb-b2c4-93addd3d1e37",
+     "iso": null,
+     "naam": "Kingston"
+    },
+    "gebied": {
+     "id": "2dd47a64-91d5-3b13-bc94-80043ed063d7",
+     "iso": "JM",
+     "naam": "Jamaica"
+    },
+    "genres": [],
+    "geslacht": "Male",
+    "gestopt": true,
+    "land": "JM",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1956",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "58497b1c-e42b-48d3-8704-3eec017921c4",
+      "naam": "Byron Lee and the Dragonaires",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "79448ab2-4d24-4587-837a-d17af7727415",
+    "naam": "Byron Lee",
+    "sorteernaam": "Lee, Byron",
+    "tags": [],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Byron Lee",
+   "opgehaald": "2026-12-12"
+  },
+  "bzn": {
+   "mb": {
+    "begin": "1966",
+    "begin_gebied": {
+     "id": "fc6a0c34-31bc-4d32-8f41-08a3ca4a399f",
+     "iso": null,
+     "naam": "Edam-Volendam"
+    },
+    "eind": "2007-06-16",
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [
+     [
+      "europop",
+      1
+     ],
+     [
+      "nederpop",
+      1
+     ],
+     [
+      "palingsound",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": true,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1966",
+      "eind": "1974",
+      "gestopt": true,
+      "mbid": "d32555ec-bee6-44bf-8837-196f98b66b9b",
+      "naam": "Jan Veerman",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1967",
+      "eind": "1969",
+      "gestopt": true,
+      "mbid": "ad49b6a9-c71d-4aeb-a575-141ae21f33ed",
+      "naam": "Jaap Sombroek",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1969-10-17",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8c4e9481-4d23-4b58-8608-c8dcbd9d89f8",
+      "naam": "Jan Keizer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": "1976",
+      "eind": "1984",
+      "gestopt": true,
+      "mbid": "4f4e7107-63b0-4b1d-b552-19078e221358",
+      "naam": "Anny Schilder",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "2b2c95d3-59c7-4d22-afaa-151e781f8c46",
+      "naam": "Maribelle",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "eb712adf-b843-4b3a-8161-c91190f86997",
+      "naam": "John Meijer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "91a09af3-a3dc-4d59-89e0-3f92c8ebeec3",
+      "naam": "Dick Plat",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "ac00690b-15e7-47bc-9994-c929415813d7",
+      "naam": "Carola Smit",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "fa0d5d6a-e679-45e4-9531-5e91b457f7bf",
+      "naam": "Cees Tol",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a09b193b-1291-4416-8707-948486dec65d",
+      "naam": "Jan Tuijp",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "71397a19-7fea-4da4-b96c-50cfd06607f0",
+      "naam": "Jack Veerman",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9019e09f-2955-4509-9bdc-1017549c9703",
+      "naam": "Evert Woestenburg",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "f25a3938-815c-4d97-b441-2749c0ecb89d",
+      "naam": "Gerrit Woestenburg",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "7a6950d8-4df4-4ed7-bf68-f1db1e18fa56",
+    "naam": "BZN",
+    "sorteernaam": "BZN",
+    "tags": [
+     [
+      "aln-sh",
+      1
+     ],
+     [
+      "dutch",
+      1
+     ],
+     [
+      "europop",
+      1
+     ],
+     [
+      "nederpop",
+      1
+     ],
+     [
+      "palingsound",
+      1
+     ]
+    ],
+    "toelichting": "Dutch band",
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "BZN",
+   "opgehaald": "2026-12-12"
+  },
+  "c jerome": {
+   "mb": {
+    "begin": "1946-12-21",
+    "begin_gebied": {
+     "id": "dc10c22b-e510-4006-8b7f-fecb4f36436e",
+     "iso": null,
+     "naam": "Paris"
+    },
+    "eind": "2000-03-14",
+    "eind_gebied": {
+     "id": "dc10c22b-e510-4006-8b7f-fecb4f36436e",
+     "iso": null,
+     "naam": "Paris"
+    },
+    "gebied": {
+     "id": "08310658-51eb-3801-80de-5a0739207115",
+     "iso": "FR",
+     "naam": "France"
+    },
+    "genres": [
+     [
+      "chanson française",
+      1
+     ],
+     [
+      "yé-yé",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": true,
+    "land": "FR",
+    "leden": [],
+    "mbid": "5525a89a-1530-4f72-b5b3-4de076ebdb21",
+    "naam": "C. Jérôme",
+    "sorteernaam": "Jérôme, C.",
+    "tags": [
+     [
+      "chanson française",
+      1
+     ],
+     [
+      "french",
+      1
+     ],
+     [
+      "yé-yé",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "C Jerome",
+   "opgehaald": "2026-12-12"
+  },
+  "calum scott": {
+   "mb": {
+    "begin": "1988-10-12",
+    "begin_gebied": {
+     "id": "aab5b67e-3b98-44a5-8336-1c3d326d9082",
+     "iso": null,
+     "naam": "Kingston upon Hull"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [
+     [
+      "pop",
+      2
+     ],
+     [
+      "ballad",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "GB",
+    "leden": [],
+    "mbid": "68fdc9cc-1094-48bb-942f-66492343e41c",
+    "naam": "Calum Scott",
+    "sorteernaam": "Scott, Calum",
+    "tags": [
+     [
+      "pop",
+      2
+     ],
+     [
+      "ballad",
+      1
+     ],
+     [
+      "lgbtqi",
+      1
+     ],
+     [
+      "queer",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "opname",
+   "naam": "Calum Scott",
+   "opgehaald": "2026-12-12"
+  },
+  "calvin harris": {
+   "mb": {
+    "begin": "1984-01-17",
+    "begin_gebied": {
+     "id": "8e7708ce-f3fc-4e70-aae5-e8d47741389c",
+     "iso": null,
+     "naam": "Dumfries"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "6fa1c7da-6689-4cec-85f9-680f853e8a08",
+     "iso": null,
+     "naam": "Scotland"
+    },
+    "genres": [
+     [
+      "dance-pop",
+      7
+     ],
+     [
+      "edm",
+      6
+     ],
+     [
+      "electronic",
+      6
+     ],
+     [
+      "electropop",
+      5
+     ],
+     [
+      "electro house",
+      4
+     ],
+     [
+      "dance",
+      3
+     ],
+     [
+      "nu disco",
+      3
+     ],
+     [
+      "progressive house",
+      3
+     ],
+     [
+      "club",
+      2
+     ],
+     [
+      "festival progressive house",
+      2
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "GB",
+    "leden": [],
+    "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
+    "naam": "Calvin Harris",
+    "sorteernaam": "Harris, Calvin",
+    "tags": [
+     [
+      "dance-pop",
+      7
+     ],
+     [
+      "edm",
+      6
+     ],
+     [
+      "electronic",
+      6
+     ],
+     [
+      "electropop",
+      5
+     ],
+     [
+      "electro house",
+      4
+     ],
+     [
+      "dance",
+      3
+     ],
+     [
+      "nu disco",
+      3
+     ],
+     [
+      "nu-disco",
+      3
+     ],
+     [
+      "progressive house",
+      3
+     ],
+     [
+      "2010s",
+      2
+     ]
+    ],
+    "toelichting": "Scottish DJ and producer",
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Calvin Harris",
+   "opgehaald": "2026-12-12"
+  },
+  "camila cabello": {
+   "mb": {
+    "begin": "1997-03-03",
+    "begin_gebied": {
+     "id": "30f3af91-b71f-4960-9268-75efa03126f9",
+     "iso": null,
+     "naam": "Cojímar"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "pop",
+      4
+     ],
+     [
+      "dance-pop",
+      1
+     ],
+     [
+      "electropop",
+      1
+     ],
+     [
+      "hyperpop",
+      1
+     ],
+     [
+      "latin pop",
+      1
+     ],
+     [
+      "r&b",
+      1
+     ]
+    ],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "original"
+      ],
+      "begin": "2012-07-27",
+      "eind": "2016-12-18",
+      "gestopt": true,
+      "mbid": "e565610b-9a8f-451d-b594-ea658d76f725",
+      "naam": "Fifth Harmony",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "01b8b5bf-06cb-45da-85fb-61ada72fcd69",
+    "naam": "Camila Cabello",
+    "sorteernaam": "Cabello, Camila",
+    "tags": [
+     [
+      "pop",
+      4
+     ],
+     [
+      "dance-pop",
+      1
+     ],
+     [
+      "electropop",
+      1
+     ],
+     [
+      "female vocals",
+      1
+     ],
+     [
+      "gen z",
+      1
+     ],
+     [
+      "hyperpop",
+      1
+     ],
+     [
+      "latin pop",
+      1
+     ],
+     [
+      "r&b",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Camila Cabello",
+   "opgehaald": "2026-12-12"
+  },
+  "candlewick green": {
+   "mb": {
+    "begin": null,
+    "begin_gebied": null,
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "iso": "GB",
+     "naam": "United Kingdom"
+    },
+    "genres": [],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "GB",
+    "leden": [
+     {
+      "attributen": [
+       "keyboard"
+      ],
+      "begin": null,
+      "eind": "1975",
+      "gestopt": true,
+      "mbid": "dbdbea6b-e435-469f-a3ef-cc12a8f2e13b",
+      "naam": "Andy Ball",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "7f3dfcba-3eb7-485a-bda2-55d4c550a2a5",
+      "naam": "Derek Cleary",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "8c1d7db3-ae85-42b3-9854-4c793d918721",
+      "naam": "Lennie Coswell",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "c7f559b2-14a9-47b4-87b5-0f475292b09e",
+      "naam": "Dudley Jones",
+      "richting": "lid",
+      "type": null
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a5e433e6-fd1d-46c6-a3ba-6a5fb84f3630",
+      "naam": "Alan Leyland",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "1f813325-1e6c-4f82-8078-895069572b65",
+      "naam": "Jimmy Nunnen",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "d922f2be-4a3e-4ae1-a817-916fe1f61b4c",
+      "naam": "Terry Webb",
+      "richting": "lid",
+      "type": null
+     }
+    ],
+    "mbid": "2e054b16-55fd-45e4-9bfc-63af8d3d335d",
+    "naam": "Candlewick Green",
+    "sorteernaam": "Candlewick Green",
+    "tags": [],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Candlewick Green",
+   "opgehaald": "2026-12-12"
+  },
+  "candy dulfer": {
+   "mb": {
+    "begin": "1969-09-19",
+    "begin_gebied": {
+     "id": "e8e317a1-268c-4e46-9db1-f10af959ffca",
+     "iso": null,
+     "naam": "Amsterdam"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [
+     [
+      "funk",
+      3
+     ],
+     [
+      "jazz",
+      3
+     ],
+     [
+      "smooth jazz",
+      3
+     ],
+     [
+      "contemporary jazz",
+      2
+     ],
+     [
+      "nu jazz",
+      1
+     ]
+    ],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "4e8c093e-9eaa-46a7-966b-afdb64af6fab",
+      "naam": "The One Nite Alone Band",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "274718a2-5214-4673-bb46-ce1eef1335bd",
+    "naam": "Candy Dulfer",
+    "sorteernaam": "Dulfer, Candy",
+    "tags": [
+     [
+      "funk",
+      3
+     ],
+     [
+      "jazz",
+      3
+     ],
+     [
+      "smooth jazz",
+      3
+     ],
+     [
+      "contemporary jazz",
+      2
+     ],
+     [
+      "nu jazz",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Candy Dulfer",
+   "opgehaald": "2026-12-12"
+  },
+  "canned heat": {
+   "mb": {
+    "begin": "1965",
+    "begin_gebied": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "iso": null,
+     "naam": "Los Angeles"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "blues rock",
+      8
+     ],
+     [
+      "blues",
+      6
+     ],
+     [
+      "boogie rock",
+      4
+     ],
+     [
+      "electric blues",
+      4
+     ],
+     [
+      "rock",
+      3
+     ],
+     [
+      "folk rock",
+      1
+     ]
+    ],
+    "geslacht": null,
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1965",
+      "eind": "1965",
+      "gestopt": true,
+      "mbid": "7b01f6bf-8ca4-4b85-9df0-d0b1be0fed8c",
+      "naam": "Kenny Edwards",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional",
+       "membranophone"
+      ],
+      "begin": "1965",
+      "eind": "1965",
+      "gestopt": true,
+      "mbid": "c85171ed-4286-4db3-9f27-45d2fecb03d3",
+      "naam": "Ron Holmes",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "original"
+      ],
+      "begin": "1965",
+      "eind": "1965",
+      "gestopt": true,
+      "mbid": "e5bc3cc6-c5de-4b01-9bfa-656f17ff9e82",
+      "naam": "Mike Perlowin",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "membranophone",
+       "original"
+      ],
+      "begin": "1965",
+      "eind": "1965",
+      "gestopt": true,
+      "mbid": "07ed8d42-7fe6-4a05-9c4a-aa459ec28622",
+      "naam": "Keith Sawyer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar",
+       "original"
+      ],
+      "begin": "1965",
+      "eind": "1966",
+      "gestopt": true,
+      "mbid": "ef8db165-227d-4e95-bd48-9cc7c0dabf77",
+      "naam": "Stuart Brotman",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "drums (drum set)"
+      ],
+      "begin": "1965",
+      "eind": "1967",
+      "gestopt": true,
+      "mbid": "48f19309-330b-4d05-8961-87d30278759d",
+      "naam": "Frank Cook",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1965",
+      "eind": "1969",
+      "gestopt": true,
+      "mbid": "87f1d57c-6197-4d54-89a8-311122526225",
+      "naam": "Henry Vestine",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "harmonica",
+       "lead vocals",
+       "original"
+      ],
+      "begin": "1965",
+      "eind": "1970",
+      "gestopt": true,
+      "mbid": "a86e10f7-8ec8-457d-af00-9d584a738a1f",
+      "naam": "Alan Wilson",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "lead vocals",
+       "original"
+      ],
+      "begin": "1965",
+      "eind": "1971",
+      "gestopt": true,
+      "mbid": "6bedd038-dfb9-433a-8700-d75373748bbe",
+      "naam": "Bob Hite",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1966",
+      "eind": "1967",
+      "gestopt": true,
+      "mbid": "91470a46-d262-4dd8-919e-c0a978b9f02e",
+      "naam": "Mark Andes",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar",
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1967",
+      "eind": "1970-05",
+      "gestopt": true,
+      "mbid": "b7b64a41-f7cb-4266-9fad-eb28fc6aaf0b",
+      "naam": "Larry Taylor",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "lead vocals",
+       "membranophone"
+      ],
+      "begin": "1967",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "75a90c17-de5e-48b1-9e17-93bcc7c5d3b7",
+      "naam": "Fito de la Parra",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar family"
+      ],
+      "begin": "1969",
+      "eind": "1971",
+      "gestopt": true,
+      "mbid": "e3cd8c79-46bc-481f-905f-480847ada894",
+      "naam": "Harvey Mandel",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1970",
+      "eind": "1972",
+      "gestopt": true,
+      "mbid": "fcf5fdf8-d303-4a04-9a9f-96e4e7cc0398",
+      "naam": "Antonio de la Barreda",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1970",
+      "eind": "1972",
+      "gestopt": true,
+      "mbid": "d3736e65-5b85-45aa-9750-18ae8c469f40",
+      "naam": "Joel Scott Hill",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1970",
+      "eind": "1974",
+      "gestopt": true,
+      "mbid": "87f1d57c-6197-4d54-89a8-311122526225",
+      "naam": "Henry Vestine",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "keyboard"
+      ],
+      "begin": "1972",
+      "eind": "1974",
+      "gestopt": true,
+      "mbid": "a4b35344-e2c7-416c-801f-9709c83a9d94",
+      "naam": "Ed Beyer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1972",
+      "eind": "1974",
+      "gestopt": true,
+      "mbid": "4e51b45c-38b3-4364-bb30-a509913a6bcc",
+      "naam": "James Shane",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1972",
+      "eind": "1977",
+      "gestopt": true,
+      "mbid": "b1c87d10-04c1-4178-b0ab-8f1b7a5a8db8",
+      "naam": "Richard Hite",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional",
+       "trombone"
+      ],
+      "begin": "1974",
+      "eind": "1974",
+      "gestopt": true,
+      "mbid": "4bf684f4-b3c5-4083-b10e-4ba38663839b",
+      "naam": "Jock Ellis",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional",
+       "saxophone"
+      ],
+      "begin": "1974",
+      "eind": "1974",
+      "gestopt": true,
+      "mbid": "cbaf9af5-9dec-4eac-804b-ae374ff46b69",
+      "naam": "Clifford Solomon",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "keyboard"
+      ],
+      "begin": "1974",
+      "eind": "1976",
+      "gestopt": true,
+      "mbid": "7ddc6ea0-344c-443f-9740-aa7f82c94f67",
+      "naam": "Gene Taylor",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1974",
+      "eind": "1977",
+      "gestopt": true,
+      "mbid": "3fcb9308-c98f-4bec-a6f2-f4abeecde242",
+      "naam": "Chris Morgan",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional",
+       "guitar"
+      ],
+      "begin": "1976",
+      "eind": "1976",
+      "gestopt": true,
+      "mbid": "e4f0fab9-23ce-4c92-87e1-7a454691e474",
+      "naam": "Stan Webb",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1976",
+      "eind": "1977",
+      "gestopt": true,
+      "mbid": "1521b350-269d-4613-acc5-07f72c878b1b",
+      "naam": "Mark Skyer",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1977",
+      "eind": "1978",
+      "gestopt": true,
+      "mbid": "8ed02661-ee09-4de4-a42d-8fd583a68c4f",
+      "naam": "Richard Exley",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "keyboard"
+      ],
+      "begin": "1978",
+      "eind": "1978",
+      "gestopt": true,
+      "mbid": "657ece95-2a4c-4122-8ccb-ec195c550aa0",
+      "naam": "Ronnie Barron",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1978",
+      "eind": "1980",
+      "gestopt": true,
+      "mbid": "6c96d2e7-fac6-4360-84d3-e305cd763492",
+      "naam": "Hollywood Fats",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "keyboard"
+      ],
+      "begin": "1978",
+      "eind": "1980",
+      "gestopt": true,
+      "mbid": "154aacf3-7abc-4295-bccf-80a937deaf29",
+      "naam": "Jay Spell",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar",
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1978",
+      "eind": "1980",
+      "gestopt": true,
+      "mbid": "b7b64a41-f7cb-4266-9fad-eb28fc6aaf0b",
+      "naam": "Larry Taylor",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1980",
+      "eind": "1980",
+      "gestopt": true,
+      "mbid": "2a63928e-af6e-4e1e-9b94-28ffc978fae4",
+      "naam": "Jon Lamb",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1980",
+      "eind": "1981",
+      "gestopt": true,
+      "mbid": "87f1d57c-6197-4d54-89a8-311122526225",
+      "naam": "Henry Vestine",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1980",
+      "eind": "1984",
+      "gestopt": true,
+      "mbid": "8772977d-67f6-4710-bd2b-370842d3a6c8",
+      "naam": "Mike Halby",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1980",
+      "eind": "1985",
+      "gestopt": true,
+      "mbid": "252b9d43-0ae4-4e3b-b2b9-6c84e8f92531",
+      "naam": "Ernie Rodriguez",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "harmonica",
+       "lead vocals"
+      ],
+      "begin": "1981",
+      "eind": "1985",
+      "gestopt": true,
+      "mbid": "5f07db79-2c02-4de1-9490-00253201ccb5",
+      "naam": "Richard Kellogg",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "lead vocals"
+      ],
+      "begin": "1981",
+      "eind": "1985",
+      "gestopt": true,
+      "mbid": "915eedb6-1f97-4dc1-8e95-a5bc6e0fe54c",
+      "naam": "Rick Kellogg",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "harmonica"
+      ],
+      "begin": "1981",
+      "eind": "1985",
+      "gestopt": true,
+      "mbid": "915eedb6-1f97-4dc1-8e95-a5bc6e0fe54c",
+      "naam": "Rick Kellogg",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1981",
+      "eind": "1985",
+      "gestopt": true,
+      "mbid": "efddcf31-943b-49f0-aef1-cf5539d8048b",
+      "naam": "Walter Trout",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1985",
+      "eind": "1987",
+      "gestopt": true,
+      "mbid": "4a500430-a4a3-4926-9f45-5888a6ff9b6f",
+      "naam": "Skip Jones",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1985",
+      "eind": "1988",
+      "gestopt": true,
+      "mbid": "87f1d57c-6197-4d54-89a8-311122526225",
+      "naam": "Henry Vestine",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "harmonica",
+       "lead vocals"
+      ],
+      "begin": "1985",
+      "eind": "1995",
+      "gestopt": true,
+      "mbid": "ccfcca83-3a94-4f7d-a711-54ba1e7db031",
+      "naam": "James Thornbury",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "keyboard"
+      ],
+      "begin": "1987",
+      "eind": "1988",
+      "gestopt": true,
+      "mbid": "657ece95-2a4c-4122-8ccb-ec195c550aa0",
+      "naam": "Ronnie Barron",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar",
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1987",
+      "eind": "1992",
+      "gestopt": true,
+      "mbid": "b7b64a41-f7cb-4266-9fad-eb28fc6aaf0b",
+      "naam": "Larry Taylor",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1988",
+      "eind": "1990",
+      "gestopt": true,
+      "mbid": "f2376426-f449-4e0e-9a6c-59adba71a31e",
+      "naam": "Junior Watson",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1990",
+      "eind": "1992",
+      "gestopt": true,
+      "mbid": "e3cd8c79-46bc-481f-905f-480847ada894",
+      "naam": "Harvey Mandel",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1990",
+      "eind": "1996",
+      "gestopt": true,
+      "mbid": "426ef3db-4679-4a7c-8d19-9469855a5c17",
+      "naam": "Ron Shumake",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1992",
+      "eind": "1992",
+      "gestopt": true,
+      "mbid": "17371f5a-268f-4244-92ae-7b496db5f955",
+      "naam": "Becky Barksdale",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1992",
+      "eind": "1992",
+      "gestopt": true,
+      "mbid": "10ec4ad3-a1a8-482c-8924-4472f9f44346",
+      "naam": "Smokey Hormel",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1992",
+      "eind": "1997",
+      "gestopt": true,
+      "mbid": "87f1d57c-6197-4d54-89a8-311122526225",
+      "naam": "Henry Vestine",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1992",
+      "eind": "1997",
+      "gestopt": true,
+      "mbid": "f2376426-f449-4e0e-9a6c-59adba71a31e",
+      "naam": "Junior Watson",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "harmonica",
+       "lead vocals"
+      ],
+      "begin": "1995",
+      "eind": "2000",
+      "gestopt": true,
+      "mbid": "5daa5857-d3af-4dd6-bd9c-b3c1d8c0c35c",
+      "naam": "Robert Lucas",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "additional",
+       "bass guitar"
+      ],
+      "begin": "1996",
+      "eind": "1996",
+      "gestopt": true,
+      "mbid": "2d7aa1b8-8dc4-4fd1-ae69-4617c051d3db",
+      "naam": "Mark \"Pocket\" Goldberg",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar",
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "1996",
+      "eind": "1997",
+      "gestopt": true,
+      "mbid": "b7b64a41-f7cb-4266-9fad-eb28fc6aaf0b",
+      "naam": "Larry Taylor",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1996",
+      "eind": "1999",
+      "gestopt": true,
+      "mbid": "e3cd8c79-46bc-481f-905f-480847ada894",
+      "naam": "Harvey Mandel",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar"
+      ],
+      "begin": "1996",
+      "eind": "2010",
+      "gestopt": true,
+      "mbid": "eafa2341-8b65-4170-bd97-d9cb1e8f086f",
+      "naam": "Greg Kage",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "1997",
+      "eind": "2000",
+      "gestopt": true,
+      "mbid": "22f48f1c-8065-42bd-9bd4-e417816da752",
+      "naam": "Paul Bryant",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "flute",
+       "saxophone"
+      ],
+      "begin": "2000",
+      "eind": "2005",
+      "gestopt": true,
+      "mbid": "6d1e0dda-07d1-4087-b37f-494bea4c6972",
+      "naam": "Stanley Behrens",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "2000",
+      "eind": "2005",
+      "gestopt": true,
+      "mbid": "d28e6e9a-ff9b-42c3-be8a-ebf5d3c22dfb",
+      "naam": "Dallas Hodge",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "2000",
+      "eind": "2006",
+      "gestopt": true,
+      "mbid": "2812b780-7ad9-4cd0-aab9-63eae490a0f9",
+      "naam": "John Paulus",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar",
+       "harmonica",
+       "lead vocals"
+      ],
+      "begin": "2005",
+      "eind": "2008",
+      "gestopt": true,
+      "mbid": "5daa5857-d3af-4dd6-bd9c-b3c1d8c0c35c",
+      "naam": "Robert Lucas",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "2006",
+      "eind": "2010",
+      "gestopt": true,
+      "mbid": "c2a06f88-647b-476d-aa6c-2b9e2cd4ef7d",
+      "naam": "Barry Levenson",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar",
+       "guitar",
+       "harmonica",
+       "lead vocals"
+      ],
+      "begin": "2008",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "2b9b6089-623a-425e-b812-b1254c264fa0",
+      "naam": "Dale Wesley Spalding",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "bass guitar",
+       "guitar",
+       "lead vocals"
+      ],
+      "begin": "2010",
+      "eind": "2019-08-19",
+      "gestopt": true,
+      "mbid": "b7b64a41-f7cb-4266-9fad-eb28fc6aaf0b",
+      "naam": "Larry Taylor",
+      "richting": "lid",
+      "type": "Person"
+     },
+     {
+      "attributen": [
+       "guitar"
+      ],
+      "begin": "2010",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "e3cd8c79-46bc-481f-905f-480847ada894",
+      "naam": "Harvey Mandel",
+      "richting": "lid",
+      "type": "Person"
+     }
+    ],
+    "mbid": "815a0279-558c-4522-ac3b-6a1e259e95b5",
+    "naam": "Canned Heat",
+    "sorteernaam": "Canned Heat",
+    "tags": [
+     [
+      "blues rock",
+      8
+     ],
+     [
+      "blues",
+      6
+     ],
+     [
+      "boogie rock",
+      4
+     ],
+     [
+      "electric blues",
+      4
+     ],
+     [
+      "rock",
+      3
+     ],
+     [
+      "folk rock",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Group"
+   },
+   "methode": "naam",
+   "naam": "Canned Heat",
+   "opgehaald": "2026-12-12"
+  },
+  "captain & tenille": {
+   "methode": "geen",
+   "naam": "Captain & Tenille",
+   "opgehaald": "2026-12-12"
+  },
+  "carel kraayenhof": {
+   "mb": {
+    "begin": "1958-07-15",
+    "begin_gebied": {
+     "id": "f1c3ee20-a127-4c0a-be45-9459ac1ee3a3",
+     "iso": null,
+     "naam": "Aalst"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+     "iso": "NL",
+     "naam": "Netherlands"
+    },
+    "genres": [],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "NL",
+    "leden": [
+     {
+      "attributen": [],
+      "begin": "1988",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "bd41da56-8b54-49ef-be1e-b3bbf62a80d0",
+      "naam": "Sexteto Canyengue",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "a338226f-5691-4e84-bf81-2b475313e4cb",
+      "naam": "Eerste Utrechtse Trekzak Societeit (EUTS)",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "8ad33505-e526-4e58-a4fc-4d7f906703ce",
+    "naam": "Carel Kraayenhof",
+    "sorteernaam": "Kraayenhof, Carel",
+    "tags": [
+     [
+      "bandoneón",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Carel Kraayenhof",
+   "opgehaald": "2026-12-12"
+  },
+  "carl douglas": {
+   "mb": {
+    "begin": "1942-05-10",
+    "begin_gebied": {
+     "id": "23e0d135-9fe7-48cb-b2c4-93addd3d1e37",
+     "iso": null,
+     "naam": "Kingston"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "2dd47a64-91d5-3b13-bc94-80043ed063d7",
+     "iso": "JM",
+     "naam": "Jamaica"
+    },
+    "genres": [
+     [
+      "disco",
+      1
+     ],
+     [
+      "pop soul",
+      1
+     ],
+     [
+      "soul",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "JM",
+    "leden": [
+     {
+      "attributen": [
+       "lead vocals"
+      ],
+      "begin": "1971",
+      "eind": "1973",
+      "gestopt": true,
+      "mbid": "de0da0bf-e603-4bef-bb30-ef231c8105c0",
+      "naam": "Gonzalez",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [
+       "eponymous",
+       "original"
+      ],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "957e1261-e88a-411f-9f17-4deae28aa5b9",
+      "naam": "Carl Douglas and the Big Stampede",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "2100ca6c-5a1d-463e-b50b-7e649debc454",
+    "naam": "Carl Douglas",
+    "sorteernaam": "Douglas, Carl",
+    "tags": [
+     [
+      "disco",
+      1
+     ],
+     [
+      "jamaican",
+      1
+     ],
+     [
+      "pop soul",
+      1
+     ],
+     [
+      "soul",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Carl Douglas",
+   "opgehaald": "2026-12-12"
+  },
+  "carlos santana": {
+   "mb": {
+    "begin": "1947-07-20",
+    "begin_gebied": {
+     "id": "14503bdd-a1d2-4e24-a6de-b93b8aeac5f6",
+     "iso": null,
+     "naam": "Autlán de Navarro"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "iso": "US",
+     "naam": "United States"
+    },
+    "genres": [
+     [
+      "blues rock",
+      3
+     ],
+     [
+      "latin rock",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "rock",
+      2
+     ],
+     [
+      "jam band",
+      1
+     ],
+     [
+      "jazz fusion",
+      1
+     ]
+    ],
+    "geslacht": "Male",
+    "gestopt": false,
+    "land": "US",
+    "leden": [
+     {
+      "attributen": [
+       "eponymous",
+       "original"
+      ],
+      "begin": "1966",
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9a3bf45c-347d-4630-894d-7cf3e8e0b632",
+      "naam": "Santana",
+      "richting": "groep",
+      "type": "Group"
+     },
+     {
+      "attributen": [],
+      "begin": null,
+      "eind": null,
+      "gestopt": false,
+      "mbid": "9f75cc52-592b-48a2-ac2a-fd5ad794ca1a",
+      "naam": "Santana Brothers",
+      "richting": "groep",
+      "type": "Group"
+     }
+    ],
+    "mbid": "f7fda030-0ba1-42e9-a385-3deebc939bc9",
+    "naam": "Carlos Santana",
+    "sorteernaam": "Santana, Carlos",
+    "tags": [
+     [
+      "blues rock",
+      3
+     ],
+     [
+      "latin rock",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "rock",
+      2
+     ],
+     [
+      "jam band",
+      1
+     ],
+     [
+      "jazz fusion",
+      1
+     ],
+     [
+      "jazz-rock",
+      1
+     ],
+     [
+      "mexican",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Carlos Santana",
+   "opgehaald": "2026-12-12"
+  },
+  "carly rae jepsen": {
+   "mb": {
+    "begin": "1985-11-21",
+    "begin_gebied": {
+     "id": "b69a6746-44d3-4eb7-b78c-53ad7d59ded9",
+     "iso": null,
+     "naam": "Mission"
+    },
+    "eind": null,
+    "eind_gebied": null,
+    "gebied": {
+     "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+     "iso": "CA",
+     "naam": "Canada"
+    },
+    "genres": [
+     [
+      "pop",
+      15
+     ],
+     [
+      "electropop",
+      5
+     ],
+     [
+      "synth-pop",
+      4
+     ],
+     [
+      "folk",
+      3
+     ],
+     [
+      "dance",
+      2
+     ],
+     [
+      "dance-pop",
+      2
+     ],
+     [
+      "disco",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "chillwave",
+      1
+     ],
+     [
+      "teen pop",
+      1
+     ]
+    ],
+    "geslacht": "Female",
+    "gestopt": false,
+    "land": "CA",
+    "leden": [],
+    "mbid": "09887aa7-226e-4ecc-9a0c-02d2ae5777e1",
+    "naam": "Carly Rae Jepsen",
+    "sorteernaam": "Jepsen, Carly Rae",
+    "tags": [
+     [
+      "pop",
+      15
+     ],
+     [
+      "electropop",
+      5
+     ],
+     [
+      "synth-pop",
+      4
+     ],
+     [
+      "folk",
+      3
+     ],
+     [
+      "dance",
+      2
+     ],
+     [
+      "dance-pop",
+      2
+     ],
+     [
+      "disco",
+      2
+     ],
+     [
+      "pop rock",
+      2
+     ],
+     [
+      "synthpop",
+      2
+     ],
+     [
+      "2010s",
+      1
+     ]
+    ],
+    "toelichting": null,
+    "type": "Person"
+   },
+   "methode": "naam",
+   "naam": "Carly Rae Jepsen",
+   "opgehaald": "2026-12-12"
   }
  },
  "gebieden": {}

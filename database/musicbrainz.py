@@ -9,7 +9,8 @@ Twee stappen:
 `ophalen` zoekt elke artiest op in de MusicBrainz API (maximaal 1 verzoek per
 seconde, zoals MusicBrainz vraagt) en bewaart een compacte uitsnede per artiest
 in de cache, met de artiest-sleutel als index. Het script is hervatbaar: wat al
-in de cache staat wordt overgeslagen. Met --opnieuw <sleutel> haal je één
+in de cache staat wordt overgeslagen. Met --plaatsen volgt een extra ronde die
+het land van geboorte- en oprichtingsplaatsen opzoekt. Met --opnieuw <sleutel> haal je één
 artiest opnieuw op.
 
 `toepassen` leest alleen de cache (geen netwerk) en schrijft de tabellen
@@ -39,7 +40,7 @@ import urllib.parse
 
 API = "https://musicbrainz.org/ws/2"
 USER_AGENT = "top2000-mcp/0.2 ( https://github.com/marcoboom/top2000-mcp )"
-PAUZE = 2.5  # seconden tussen verzoeken (MusicBrainz staat max. 1 per seconde toe)
+PAUZE = 1.0  # seconden tussen verzoeken (MusicBrainz staat max. 1 per seconde toe)
 
 # Handmatige correcties: artiest-sleutel -> MBID, of None voor "geen match".
 # Na aanpassen: `ophalen --opnieuw <sleutel>` en daarna `toepassen`.
@@ -334,7 +335,7 @@ def haal_artiest(api: Api, art: dict) -> dict:
     return item
 
 
-def ophalen(db_pad: str, cache_pad: str, opnieuw: list[str], limiet: int | None) -> None:
+def ophalen(db_pad: str, cache_pad: str, opnieuw: list[str], limiet: int | None, plaatsen: bool) -> None:
     db = sqlite3.connect(db_pad)
     cache = {"artiesten": {}, "gebieden": {}}
     if os.path.exists(cache_pad):
@@ -360,6 +361,9 @@ def ophalen(db_pad: str, cache_pad: str, opnieuw: list[str], limiet: int | None)
             bewaar(cache_pad, cache)
             print(f"  {i}/{len(todo)} ({api.aantal} verzoeken, fouten {dict(api.fouten)}) laatste: {art['naam']} -> {item['methode']}", flush=True)
     bewaar(cache_pad, cache)
+    if not plaatsen:
+        print("Klaar. (Landen van geboorte-/oprichtingsplaatsen: draai opnieuw met --plaatsen)", flush=True)
+        return
 
     # Tweede ronde: land bepalen voor geboorte-/oprichtingsplaats en voor artiesten zonder land.
     nodig = []
@@ -606,9 +610,11 @@ def main() -> None:
     p.add_argument("rapport", nargs="?")
     p.add_argument("--opnieuw", action="append", default=[], help="artiest-sleutel om opnieuw op te halen")
     p.add_argument("--limiet", type=int, help="maximaal zoveel artiesten ophalen (om te testen)")
+    p.add_argument("--plaatsen", action="store_true",
+                   help="ook het land van geboorte-/oprichtingsplaatsen opzoeken (extra ronde, ca. 1 verzoek per unieke plaats)")
     a = p.parse_args()
     if a.stap == "ophalen":
-        ophalen(a.db, a.cache, a.opnieuw, a.limiet)
+        ophalen(a.db, a.cache, a.opnieuw, a.limiet, a.plaatsen)
     else:
         toepassen(a.db, a.cache, a.rapport)
 
