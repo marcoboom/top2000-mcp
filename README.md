@@ -17,6 +17,8 @@ python3 database/import_top2000.py 251225-top-2000-database-2025.xlsx database/s
 
 Hoe de import werkt staat in [database/README.md](database/README.md).
 
+De artiesten zijn verrijkt met gegevens uit [MusicBrainz](https://musicbrainz.org): solo of groep, geslacht, land en geboorte- of oprichtingsplaats, geboren/opgericht en overleden/opgeheven, genres en bandleden. Dat doet `database/musicbrainz.py` (zie [database/README.md](database/README.md#musicbrainz-verrijking)). Na een nieuwe import draai je alleen de stap `toepassen` opnieuw; de opgehaalde gegevens staan in `database/musicbrainz_cache.json`.
+
 ## Lokaal starten
 
 Je hebt Node.js 22 of nieuwer nodig (`node -v`) en de database in `data/` (zit in de repository).
@@ -75,11 +77,12 @@ Alle tools zijn alleen-lezen. Ze geven compacte JSON terug met ids, zodat Claude
 | `zoek` | tekst, type (artiest, nummer of beide), limiet | Nummers en artiesten met id. Werkt ook bij typefouten ("boheimian rapsody"), zonder accenten ("blof") en met oude schrijfwijzen ("Golden Earrings"). |
 | `lijst` | jaar, van, tot | Een stuk van de lijst van één editie, met positie vorig jaar en stijging. Maximaal 100 posities per aanroep. |
 | `verloop_nummer` | nummer_id | De positie per editie, de hoogste en laagste notering, het gemiddelde en het aantal keer genoteerd |
-| `artiest_overzicht` | artiest_id of naam, jaar (optioneel) | Alle nummers van een artiest, ook samenwerkingen. Met jaar alleen de nummers in die editie. |
+| `artiest_overzicht` | artiest_id of naam, jaar (optioneel) | Alle nummers van een artiest, ook samenwerkingen, plus de MusicBrainz-gegevens (land, solo/groep, geboren/opgericht, genres, leden of groepen). Met jaar alleen de nummers in die editie. |
 | `stijgers_dalers` | jaar, richting, aantal | De grootste stijgers of dalers ten opzichte van het jaar ervoor |
 | `nieuw_en_uitgevallen` | jaar, limiet | Nieuwe binnenkomers, terugkeerders en uitvallers, met totalen |
 | `uitzendmoment` | nummer_id, of datum met eventueel een uur | De dag en het uur van uitzending, of wat er op dat moment gedraaid werd. Alleen voor 2025. |
 | `statistiek` | onderwerp (decennium, releasejaar, artiest of altijd_genoteerd), jaar, aantal | Tellingen en ranglijsten |
+| `wie_is_het` | voorwaarden (eigenschap, operator, waarde), in_jaar, top, limiet | Voor een 'Wie is het'-spel: de nummers die overblijven na de antwoorden tot nu toe, de verdeling van eigenschappen en de vragen die de groep het best halveren. Eigenschappen: solo_of_groep, geslacht, land, afkomst, werelddeel, hoofdgenre, genre, overleden, opgeheven, samenwerking, decennium, releasejaar, geboortejaar, opgericht, artiest_beginjaar, aantal_leden, hoogste_positie, aantal_noteringen, eerste_editie. |
 | `nummers_filteren` | aantal noteringen (min/max), releasejaar, hoogste positie, eerste/laatste editie, in_jaar, niet_in_jaar, sorteer, limiet, offset | Alle nummers die aan de voorwaarden voldoen, met totaal. Bijvoorbeeld "alle nummers die maar één keer in de lijst stonden, op artiest en titel". Maximaal 500 per aanroep, daarna verder met offset. |
 
 ### Resources
@@ -100,11 +103,14 @@ src/
   server.ts    registreert de tools, resources en prompts (zod-schema's)
   top2000.ts   alle databasevragen, los te testen
   zoeken.ts    normalisatie en fuzzy zoeken
+  spel.ts      'Wie is het': filteren op eigenschappen en beste vraag kiezen
 test/
   top2000.test.ts  tests van de databasevragen
+  spel.test.ts     tests van wie_is_het en de MusicBrainz-gegevens
   mcp.test.ts      start dist/index.js en praat er MCP mee
 database/
   schema.sql, import_top2000.py   bouwen de database uit de Excel
+  musicbrainz.py, musicbrainz_cache.json   verrijken de artiesten met MusicBrainz
 data/
   top2000.sqlite   de database
 ```
@@ -112,7 +118,8 @@ data/
 ## Nieuwe editie toevoegen (2026)
 
 1. Draai `database/import_top2000.py` op de nieuwe Excel, met `data/top2000.sqlite` als uitvoer.
-2. Herstart de server. De jaren worden uit de tabel `editie` gelezen, dus de code hoeft niet aangepast te worden.
+2. Haal nieuwe artiesten op en pas de verrijking toe: `python3 database/musicbrainz.py ophalen data/top2000.sqlite database/musicbrainz_cache.json` en daarna `python3 database/musicbrainz.py toepassen data/top2000.sqlite database/musicbrainz_cache.json database/musicbrainz_rapport.md`. Bestaande artiesten komen uit de cache.
+3. Herstart de server. De jaren worden uit de tabel `editie` gelezen, dus de code hoeft niet aangepast te worden.
 
 ## Aannames (graag checken)
 
@@ -122,4 +129,5 @@ data/
 - **B4. Het releasejaar komt uit `nummer.releasejaar`**, dus uit de meest recente editie. Bij ruim 200 nummers stond in oudere edities een ander jaar. Dat raakt `statistiek` met de onderwerpen decennium en releasejaar.
 - **B5. Een samenwerking telt mee voor elke artiest.** In `statistiek` met onderwerp artiest telt "David Bowie & Queen" dus voor allebei.
 - **B6. `artiest_overzicht` met een naam** werkt alleen als de naam precies één artiest oplevert (accenten en hoofdletters doen niet mee). Anders krijgt Claude suggesties met id terug.
+- **B8. `wie_is_het` kijkt naar de eerstgenoemde artiest.** Bij "Queen & David Bowie" gelden de eigenschappen van Queen. Bij `is_niet` blijven nummers met een onbekende waarde staan, zodat je niet per ongeluk het goede antwoord wegstreept.
 - **B7. Geen generieke SQL-tool.** Het advies noemt die als lokale extra. Die is nog niet gebouwd.

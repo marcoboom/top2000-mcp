@@ -134,6 +134,36 @@ WHERE editie_jaar = 2025 AND artiest LIKE '%Golden Earring%';
 
 Correcties zijn makkelijk aan te brengen. Voeg ze toe aan `ARTIEST_ALIAS`, `NIET_SPLITSEN`, `NIET_SAMENVOEGEN` of `AUTEUR_NIET_OVERNEMEN` bovenin het script en draai de import opnieuw.
 
+## MusicBrainz-verrijking
+
+`musicbrainz.py` voegt per artiest gegevens uit [MusicBrainz](https://musicbrainz.org) toe, bedoeld voor onder meer een 'Wie is het'-spel. Alleen de standaardbibliotheek van Python is nodig.
+
+```bash
+# 1. Ophalen (netwerk, 1 verzoek per seconde; hervatbaar, slaat over wat al in de cache staat)
+python3 musicbrainz.py ophalen top2000.sqlite musicbrainz_cache.json
+# 2. Toepassen (geen netwerk): schrijft de tabellen en views en een rapport
+python3 musicbrainz.py toepassen top2000.sqlite musicbrainz_cache.json musicbrainz_rapport.md
+```
+
+**Koppelen.** Per artiest zoekt het script eerst opnames van zijn bekendste Top 2000-nummers (`recording:"titel" AND artist:"naam"`) en kiest de MusicBrainz-artiest die daar het vaakst bij hoort (`opname`). Lukt dat niet, dan zoekt het op artiestnaam (`naam`). Bij meerdere kandidaten staat er `_twijfel` achter; die staan in het rapport om na te lopen. Een verkeerde of ontbrekende koppeling corrigeer je in `MBID_CORRECTIES` bovenin het script, gevolgd door `ophalen --opnieuw <sleutel>` en `toepassen`.
+
+**Cache.** `musicbrainz_cache.json` staat op de artiest-`sleutel`, dus hij overleeft een herbouw van de database. Er staat alleen een uitsnede in (geen ruwe API-antwoorden).
+
+| Tabel / view | Inhoud |
+|---|---|
+| `artiest_mb` | Eén rij per artiest: mbid, soort (persoon, groep, orkest, koor), solo_of_groep, geslacht, land en werelddeel, geboorte- of oprichtingsplaats met land, begin- en einddatum (geboren/overleden of opgericht/opgeheven), aantal (oud-)leden, hoofdgenre, matchmethode |
+| `artiest_genre` | Genres per artiest met het aantal stemmen in MusicBrainz |
+| `artiest_lid` | Bandlidmaatschap met begin en eind. Staat het lid of de groep zelf in de Top 2000, dan verwijst `lid_artiest_id` of `groep_artiest_id` ernaar (bv. Phil Collins in Genesis) |
+| `v_artiest_spel` | Alle spelvragen per artiest op een rij, plus eerste en laatste releasejaar in de Top 2000 |
+| `v_nummer_spel` | Per nummer de eigenschappen van nummer én eerstgenoemde artiest, voor de MCP-tool `wie_is_het` |
+
+Let op bij het gebruik:
+
+- Bij een persoon zijn `begindatum`/`einddatum` geboorte en overlijden, bij een groep oprichting en opheffing. "Jaren actief" van een solo-artiest staat niet in MusicBrainz; gebruik daarvoor `eerste_releasejaar`/`laatste_releasejaar` uit `v_artiest_spel`.
+- `land` is het land waar MusicBrainz de artiest bij indeelt; `afkomst` is het land van de geboorte- of oprichtingsplaats (Adamo: land België, geboren in Italië).
+- `aantal_leden` telt iedereen die ooit lid was, ook kortstondig.
+- Kerngegevens van MusicBrainz zijn CC0. Genres en tags vallen onder CC BY-NC-SA 3.0: noem MusicBrainz als bron en gebruik ze niet commercieel.
+
 ## Waarom SQLite
 
 Het gaat om een kleine dataset die alleen gelezen wordt: 54.000 noteringen en één update per jaar. SQLite is één bestand zonder server en heeft ingebouwde full-text search. Het werkt direct met Python- en TypeScript-MCP-SDK's, en het bestand kan zo mee in een Docker-image of naar een hostingplatform. Een overstap naar Postgres kan later met hetzelfde schema, als de server publiek gaat met veel gelijktijdig gebruik.

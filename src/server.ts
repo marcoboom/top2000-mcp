@@ -2,6 +2,7 @@
 import { McpServer, ResourceTemplate, type CallToolResult } from '@modelcontextprotocol/server';
 import { z } from 'zod';
 import { MAX_FILTER, MAX_LIJST, Top2000, Top2000Fout } from './top2000.js';
+import { EIGENSCHAP_NAMEN, WieIsHet } from './spel.js';
 
 export const BRON =
   'Bron: Top 2000-database 1999-2025 van Erwin Groenhof (versie 2025.4), samengesteld uit de lijsten van NPO Radio 2. Alleen voor eigen gebruik.';
@@ -29,6 +30,7 @@ function veilig<A>(fn: (args: A) => unknown) {
 const ALLEEN_LEZEN = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
 
 export function maakServer(t2k: Top2000): McpServer {
+  const spel = new WieIsHet(t2k.db);
   const jaar = z
     .number()
     .int()
@@ -101,7 +103,7 @@ export function maakServer(t2k: Top2000): McpServer {
     {
       title: 'Overzicht van een artiest',
       description:
-        'Alle nummers van een artiest, ook samenwerkingen (rol hoofd of featuring), met statistieken. Met jaar: alleen de nummers in die editie, op positie.',
+        'Alle nummers van een artiest, ook samenwerkingen (rol hoofd of featuring), met statistieken en (indien bekend) MusicBrainz-gegevens: solo of groep, land, geboren/opgericht, genres, bandleden. Met jaar: alleen de nummers in die editie, op positie.',
       inputSchema: z.object({
         artiest_id: z.number().int().positive().optional().describe('Id uit de tool zoek (voorkeur)'),
         naam: z.string().min(1).optional().describe('Artiestnaam, als je geen id hebt; moet exact één artiest opleveren'),
@@ -111,7 +113,10 @@ export function maakServer(t2k: Top2000): McpServer {
     },
     veilig(({ artiest_id, naam, jaar }) => {
       if (artiest_id === undefined && !naam) throw new Top2000Fout('Geef artiest_id of naam.');
-      return t2k.artiestOverzicht(artiest_id ?? t2k.zoekArtiestId(naam!), jaar);
+      const id = artiest_id ?? t2k.zoekArtiestId(naam!);
+      const overzicht = t2k.artiestOverzicht(id, jaar);
+      const mb = spel.artiestMetadata(id);
+      return mb ? { ...overzicht, musicbrainz: mb } : overzicht;
     }),
   );
 
@@ -218,6 +223,39 @@ export function maakServer(t2k: Top2000): McpServer {
     },
     veilig((f) => t2k.nummersFilteren(f)),
   );
+
+  // 10. wie_is_het
+  if (spel.beschikbaar) {
+    server.registerTool(
+      'wie_is_het',
+      {
+        title: "Wie is het: kandidaten en beste vraag",
+        description:
+          "Voor een 'Wie is het'-spel met Top 2000-nummers: geef de antwoorden tot nu toe als voorwaarden en krijg de nummers die overblijven, " +
+          'de verdeling van eigenschappen en de vragen die de groep het best in tweeën delen. ' +
+          'Eigenschappen van de artiest (solo/groep, geslacht, land, afkomst, genre, overleden, geboortejaar, opgericht, aantal leden) komen uit MusicBrainz; ' +
+          'die van het nummer (releasejaar, decennium, hoogste positie, aantal noteringen, samenwerking) uit de lijsten. ' +
+          'Voorbeeld: [{eigenschap:"solo_of_groep",operator:"is",waarde:"groep"},{eigenschap:"land",operator:"is_niet",waarde:"Nederland"},{eigenschap:"decennium",operator:"is",waarde:1970}]. ' +
+          'Beperk de startgroep met in_jaar en top (bv. in_jaar 2025, top 100).',
+        inputSchema: z.object({
+          voorwaarden: z
+            .array(
+              z.object({
+                eigenschap: z.enum(EIGENSCHAP_NAMEN),
+                operator: z.enum(['is', 'is_niet', 'kleiner_dan', 'minstens']).default('is'),
+                waarde: z.union([z.string(), z.number(), z.boolean()]).optional().describe('Niet nodig bij ja/nee-eigenschappen (overleden, opgeheven, samenwerking)'),
+              }),
+            )
+            .default([]),
+          in_jaar: jaar.optional().describe('Alleen nummers uit deze editie'),
+          top: z.number().int().min(1).max(2000).optional().describe('Met in_jaar: alleen posities 1..top in dat jaar; zonder: nummers die ooit zo hoog stonden'),
+          limiet: z.number().int().min(0).max(MAX_LIJST).default(25).describe('Hoeveel kandidaten tonen'),
+        }),
+        annotations: ALLEEN_LEZEN,
+      },
+      veilig((a) => spel.kandidaten(a)),
+    );
+  }
 
   // Resources
   server.registerResource(
