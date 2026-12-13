@@ -10,7 +10,7 @@ let client: Client;
 beforeAll(async () => {
   client = new Client({ name: 'test', version: '1.0.0' });
   await client.connect(
-    new StdioClientTransport({ command: process.execPath, args: [resolve(root, 'dist', 'index.js')], stderr: 'ignore' }),
+    new StdioClientTransport({ command: process.execPath, args: [resolve(root, 'dist', 'index.js')], env: process.env as Record<string, string>, stderr: 'ignore' }),
   );
 }, 30_000);
 afterAll(async () => client?.close());
@@ -19,10 +19,10 @@ const tekst = (r: any) => r.content[0].text as string;
 const data = (r: any) => JSON.parse(tekst(r));
 
 describe('MCP over stdio', () => {
-  it('biedt de negen tools aan', async () => {
+  it('biedt de tien tools aan', async () => {
     const { tools } = await client.listTools();
     expect(tools.map((t) => t.name).sort()).toEqual(
-      ['artiest_overzicht', 'lijst', 'nieuw_en_uitgevallen', 'nummers_filteren', 'statistiek', 'stijgers_dalers', 'uitzendmoment', 'verloop_nummer', 'zoek'],
+      ['artiest_overzicht', 'lijst', 'nieuw_en_uitgevallen', 'nummers_filteren', 'statistiek', 'stijgers_dalers', 'uitzendmoment', 'verloop_nummer', 'wie_is_het', 'zoek'],
     );
     expect(tools.every((t) => t.annotations?.readOnlyHint)).toBe(true);
   });
@@ -54,6 +54,7 @@ describe('MCP over stdio', () => {
       ['uitzendmoment', { datum: '2025-12-31', uur: 23 }],
       ['statistiek', { onderwerp: 'decennium', jaar: 2025 }],
       ['nummers_filteren', { max_noteringen: 1, limiet: 5 }],
+      ['wie_is_het', { voorwaarden: [{ eigenschap: 'solo_of_groep', waarde: 'groep' }], in_jaar: 2025, top: 50, limiet: 3 }],
     ];
     for (const [name, args] of calls) {
       const r: any = await client.callTool({ name, arguments: args as Record<string, unknown> });
